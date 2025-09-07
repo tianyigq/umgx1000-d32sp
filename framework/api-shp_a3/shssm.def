@@ -1,0 +1,1112 @@
+LIBRARY         SHP_A3
+SECTIONS		
+  .SsmData   READ WRITE SHARED
+
+EXPORTS         
+	InitCard		@1
+	ShutCard		@2
+	DetectInter		@3
+	GetRecordTime	@4	          
+	DetectRing      @5     
+	ClearRing       @6     
+	GetDTMF			@7
+	Flash			@8
+	SetPlayVolume	@9	
+	SetRecVolume	@10
+	ClearDTMFBuf    @11   
+	StartRecordFile @12
+	StopRecordFile  @13
+	StartPlayFile	@14
+	CheckPlayingEnd	@15
+	StopPlayFile	@16
+	GetPlayPercent	@17
+	SetPlayPercent	@18
+	GetPlayTime		@19
+	SetPlayTime		@20
+	PausePlay		@21
+	RestartPlay		@22
+	FastPlay		@23
+	BackPlay		@24
+	PauseRecord		@25
+	RestartRecord	@26
+	PickUp			@27
+	HangUp			@28
+	ToneCheck		@29
+	PlayIndex		@30
+	StopIndex		@31
+	LoadIndexFile	@32
+	FreeIndexMem	@33
+	DTMFStop		@34
+	DTMFDial		@35
+	DTMFDialEnd		@36
+	GetErrorMsg		@37
+	GetBusyLen		@38
+	SetMaxSeg		@39
+	PauseCard		@40
+	RestartCard		@41
+	GetPickUp		@42
+	SetPickSens		@43
+	GetNum			@44
+	GetFZCount		@45
+	GetCallerId		@46
+
+	SetWorkMode			@47
+	SetUserCard			@48
+	SendBusyTone		@49	
+	SendRingEchoTone	@50
+	SendDialTone		@51
+	StopSendTone		@52
+	StartSendRing		@53
+	StopSendRing		@54
+	Link2Ch				@55
+	UnLink2Ch			@56
+	ListenFromCh		@57
+	StopListenFromCh	@58
+	Link3Ch				@59
+	UnLink3Ch			@60
+	SetFlashTime		@61
+	GetFlash			@62
+	SetDelay			@63
+	SetLevel			@64
+	DetectSound			@65
+	GetFax11			@66
+	GetFax21			@67
+	GetRing				@68
+	SetDialSpeed		@69
+	GetDTMFStr			@70
+
+	SsmStartCti					@71
+	SsmCloseCti					@72
+	SsmGetLastErrMsg			@73
+	SsmGetLastErrCode			@74
+	SsmGetMaxUsableBoard		@75
+	SsmGetMaxCfgBoard			@76
+	SsmGetRxDtmfBufSize			@77
+	SsmGetAccreditId			@78
+	SsmGetMaxCh					@79
+	SsmGetChType				@80
+	SsmSetMaxIdxSeg				@81
+	SsmLoadIndexData			@82
+	SsmFreeIndexData			@83
+	SsmGetTotalIndexSeg			@84
+	SsmPauseCard				@85
+	SsmRestartCard				@86
+
+	SsmSetPlayVolume			@87
+	SsmSetDtmfStopPlay			@88
+	SsmGetDtmfStopPlayFlag		@89
+	SsmSetBargeinStopPlay		@90
+	SsmGetBargeinStopPlayFlag	@91
+	SsmPlayFile					@92
+	SsmStopPlayFile				@93
+	SsmPausePlay				@94
+	SsmRestartPlay				@95
+	SsmFastFwdPlay				@96
+	SsmFastBwdPlay				@97
+	SsmSetPlayTime				@98
+	SsmSetPlayPrct				@99
+	SsmGetPlayedTime			@100
+	SsmGetPlayedPercentage		@101
+	SsmGetDataBytesToPlay		@102
+	SsmCheckPlay				@103
+	SsmGetPlayType				@104
+	SsmPlayIndexString			@105
+	SsmPlayIndexList			@106
+	SsmStopPlayIndex			@107
+	SsmClearFileList			@108
+	SsmAddToFileList			@109
+	SsmPlayFileList				@110
+	SsmStopPlayFileList			@111
+	SsmPlayMem					@112
+	SsmGetPlayOffset			@113
+	SsmSetStopPlayOffset		@114
+	SsmStopPlayMem				@115
+	SsmClearPlayMemList			@116
+	SsmAddToPlayMemList			@117
+	SsmPlayMemList				@118
+	SsmStopPlayMemList			@119
+
+	SsmSetRecVolume				@120
+	SsmGetRecType				@121
+	SsmRecToFile				@122
+	SsmPauseRecToFile			@123
+	SsmRestartRecToFile			@124
+	SsmGetRecTime				@125
+	SsmGetDataBytesToRecord		@126
+	SsmStopRecToFile			@127
+	SsmChkRecToFile				@128
+	SsmRecToMem					@129
+	SsmStopRecToMem				@130
+	SsmGetRecOffset				@131
+	SsmQueryOpRecMixer			@132
+	SsmSetRecMixer				@133
+	SsmGetRecMixerState			@134
+	SsmGetRecAGCSwitch			@135
+	SsmSetRecAGC				@136
+
+	SsmClearRxDtmfBuf			@137
+	SsmGetDtmfStr				@138
+	SsmGetRxDtmfLen				@139
+	SsmGet1stDtmf				@140
+	SsmGet1stDtmfClr			@141
+	SsmGetLastDtmf				@142
+	SsmSetWaitDtmf				@143
+	SsmChkWaitDtmf				@144
+
+	SsmQueryTxDtmf				@145
+	SsmQueryTxFlash				@146
+	SsmSetTxDtmfPara			@147
+	SsmGetTxDtmfPara			@148
+	SsmTxDtmf					@149
+	SsmStopTxDtmf				@150
+	SsmChkTxDtmf				@151
+	SsmTxFlash					@152
+	SsmChkTxFlash				@153
+
+	SsmSetLocalFlashTime		@154
+	SsmSetASDT					@155
+	SsmGetASDT					@156
+	SsmGetFlashCount			@157
+	SsmClearFlashCount			@158
+	SsmGetHookState				@159
+	SsmStartRing				@160
+	SsmStopRing					@161
+
+	SsmQueryOpSendTone			@162
+	SsmSendTone					@163
+	SsmStopSendTone				@164
+
+	SsmStartToneAnalyze			@165
+	SsmCloseToneAnalyze			@166
+	SsmGetOverallEnergy			@167
+	SsmGetVocFxFlag				@168
+	SsmGetToneAnalyzeResult		@169
+	SsmGetBusyToneLen			@170
+	SsmGetRingEchoToneTime		@171
+	SsmClearToneAnalyzeResult	@172
+	
+	SsmSetTonePara				@173
+	SsmSetIsDialToneDtrTime		@174
+	SsmSetBusyTonePeriod		@175
+	SsmSetIsBusyToneDtrCnt		@176
+	SsmSetRingEchoTonePara		@177
+	SsmSetVoiceFxPara			@178
+	SsmSetVoiceOnDetermineTime	@179
+	SsmSetMinVocDtrEnergy		@180
+
+	SsmSetNoSoundDtrmTime		@181
+	SsmSetIsBargeInDtrmTime		@182
+	SsmSetBargeInSens			@183
+	SsmGetNoSoundTime			@184
+	SsmGetNoSoundDtrmTime		@185
+	SsmGetIsBargeInDtrmTime		@186
+	SsmGetBargeInSens			@187
+	SsmDetectBargeIn			@188
+	SsmDetectNoSound			@189
+
+	SsmGetTonePara				@190
+	SsmGetIsDialToneDtrTime		@191
+	SsmGetBusyTonePeriod		@192
+	SsmGetIsBusyToneDtrCnt		@193
+	SsmGetRingEchoTonePara		@194
+	SsmGetIsNoVocDtrmTime		@195
+	SsmGetVoiceFxPara			@196
+	SsmGetVoiceOnDetermineTime	@197
+	SsmGetMinVocDtrEnergy		@198
+
+	SsmGetRingFlag				@199
+	SsmGetRingCount				@200
+	SsmClearRingCount			@201
+	SsmChkOpCallerId			@202
+	SsmGetCallerId				@203
+	SsmClearCallerId			@204
+	SsmGetCallerIdEx			@205
+	SsmClearCallerIdEx			@206
+
+	SsmPickup					@207
+	SsmHangup					@208
+	SsmAutoDial					@209
+	SsmChkAutoDial				@210
+	SsmGetChState				@211
+
+	SsmListenTo					@212
+	SsmStopListenTo				@213
+	SsmTalkWith					@214
+	SsmStopTalkWith				@215
+
+	SsmQueryOpEchoCanceller			@216
+	SsmSetEchoCanceller				@217
+	SsmGetEchoCancellerState		@218
+	SsmSetEchoCancellerStudy		@219
+	SsmGetEchoCancellerStudyState	@220
+	SsmGetEchoCancellerRatio		@221
+	SsmSaveEchoCancellerPara		@222
+
+	SsmCreateConfGroup			@223
+	SsmFreeConfGroup			@224
+	SsmJoinConfGroup			@225
+	SsmExitConfGroup			@226
+	SsmGetConfCfgInfo			@227
+	SsmGetTotalConfGroup		@228
+	SsmGetConfGrpId				@229
+	SsmGetConfGrpCfgInfo		@230
+	SsmGetConfGrpInfo			@231
+	SsmGetConfGrpMmbrId			@232
+	SsmGetConfGrpMmbrInfo		@233
+
+	GetLevel					@234
+	SetJudge					@235
+	DetectPickUp				@236
+	DetectEmpty					@237
+	SetSoundJudgeLevel			@238
+	GetSoundJudgeLevel			@239
+	SsmGetLineVoltage			@240
+	SsmGetDtrmLineVoltage		@241
+	SsmSetDtrmLineVoltage		@242
+
+	SsmQueryOpMicGain			@243
+	SsmSetMicGain				@244
+	SsmGetMicGain				@245
+
+	SetVolume					@246
+	SsmQueryOpPowerAmp			@247
+	SsmSetPowerAmpVlm			@248
+	
+	PlayListen					@249
+	PlayListenNew				@250
+	StopListen					@251
+	StopListenNew				@252
+
+	SsmQueryOpPolarRvrs			@253
+	SsmGetPolarRvrsCount		@254
+
+	SsmQueryOpPeakFrqDetect		@255
+	SsmSetPeakFrqDetectBW		@256
+	SsmGetPeakFrqDetectBW		@257
+	SsmGetPeakFrqEnergy			@258
+	SsmGetPeakFrq				@259
+
+	SsmSetPrerecord				@260
+	SsmSetTruncateTail			@261
+	SsmGetPrerecordState		@262
+	SsmGetTruncateTailTime		@263
+
+	SsmGetBusyToneCount			@264
+
+	SsmStart2ndToneAnalyzer			@265
+	SsmSet2ndBusyTonePeriod			@266
+	SsmGet2ndToneAnalyzeResult		@267
+	SsmClear2ndToneAnalyzeResult	@268
+	SsmGet2ndBusyToneLen			@269
+	SsmGet2ndBusyToneCount			@270
+	SsmGet2ndBusyTonePeriod			@271
+	SsmGet2ndToneAnalyzerState		@272
+	SsmSet2ndTonePara				@273
+	SsmGet2ndTonePara				@274
+	SsmSet2ndIsBusyToneDtrCnt		@275
+	SsmGet2ndIsBusyToneDtrCnt		@276
+	SsmSet2ndIsDialToneDtrTime		@277
+	SsmGet2ndIsDialToneDtrTime		@278
+	SsmSet2ndRingEchoTonePara		@279
+	SsmGet2ndRingEchoTonePara		@280
+
+	SsmQueryOpSS1				@281
+	SsmSendCAS					@282
+	SsmGetCAS					@283
+	SsmGetSendingCAS			@284
+	SsmSetRxR2Mode				@285
+	SsmGetR2					@286
+	SsmSendR2					@287
+	SsmStopSendR2				@288
+	SsmGetSendingR2				@289
+	SsmEnableRxDtmf				@290
+
+	SsmGetMaxPcm				@291
+	SsmGetPcmInfo				@292
+	SsmGetPcmLinkStatus			@293
+
+	SsmSearchIdleCallOutCh		@294
+	SsmSetAutoCallDirection		@295
+	SsmGetAutoCallDirection		@296
+	SsmAppendPhoNum				@297
+	SsmGetPendingReason			@298
+	SsmGetChStateKeepTime		@299
+	SsmGetPhoNumStr				@300
+	SsmGetPhoNumLen				@301
+	SsmEnableAutoSendKB			@302
+	SsmGetAutoSendKBFlag		@303
+	SsmSetKB					@304
+	SsmSetKD					@305
+	SsmSetKA					@306
+	SsmGetKD					@307
+	SsmGetKB					@308
+	SsmGetKA					@309
+	SsmSetTxCallerId			@310
+	SsmGetTxCallerId			@311
+
+	SsmSetFskPara				@312
+	SsmGetFskPara				@313
+	SsmStartSendFSK				@314
+	SsmCheckSendFsk				@315
+	SsmStopSendFsk				@316
+
+	SsmFaxGetChStateMsg			@317
+	SsmFaxGetPages				@318
+	SsmFaxStartReceive			@319
+	SsmFaxStartSend				@320
+	SsmFaxStop					@321
+	SsmFaxSetMaxSpeed			@322
+	SsmFaxCheckEnd				@323
+	SsmFaxSetID					@324
+	SsmFaxGetID					@325
+	SsmFaxSetSendMode			@326
+	SsmFaxGetRcvBytes			@327
+	SsmFaxGetSendBytes			@328
+
+	SsmEnableCh					@329
+	SsmDisableCh				@330
+	SsmResetCh					@331
+	SsmCheckResetCh				@332
+	SsmGetLSR					@333
+	SsmGetMSR					@334
+	SsmGetRTS					@335
+	SsmGetCTS					@336
+	SsmGetOH					@337
+	SsmDetectCarry				@338
+
+	SsmReadRxBuf				@339
+	SsmGetRxBufLen				@340
+	SsmClearRxBuf				@341
+	SsmWriteTxBuf				@342
+	SsmWriteTxBuf_S				@343
+	SsmWriteTxBuf_C				@344
+	SsmGetTxBufRemain			@345
+	SsmGetTxBufLen				@346
+	SsmClearTxBuf				@347
+
+	SsmListenToEx				@348
+	SsmTalkWithEx				@349
+
+	SsmSetTxTonePara			@350
+	SsmGetTxTonePara			@351
+
+	SsmGetChBusInfo				@352
+
+	SsmStartRcvFSK				@353
+	SsmCheckRcvFSK				@354
+	SsmGetRcvFSK				@355
+	SsmStopRcvFSK				@356
+
+	SsmGetAccreditIdEx			@357
+	SsmGetBoardModel			@358
+
+	SsmSetTxFlashCharTime		@359
+	SsmGetTxFlashCharTime		@360
+
+	SsmSetIgnoreLineVoltage		@361
+	SsmGetIgnoreLineVoltage		@362
+
+	SsmSetBusyTonePeriodEx		@363
+	SsmGetBusyTonePeriodEx		@364
+
+	SsmPcmTsToCh				@365
+	SsmChToPcmTs				@366
+
+	SsmSendSs7Msu				@367
+	SsmGetSs7Msu				@368
+	
+	SsmGetSs7Mtp2Msu			@369
+
+	SsmGetAutoDialFailureReason	@370
+	SsmGetBlockReason			@371
+
+	SsmFaxAppendSend			@372
+	SsmFaxSetHangup				@373
+
+	SsmGetBusyToneEx			@374
+
+	SsmBlockLocalCh				@375
+	SsmUnblockLocalCh			@376
+	SsmQueryLocalChBlockState	@377
+
+	SsmBlockLocalPCM			@378
+	SsmUnblockLocalPCM			@379
+	SsmQueryLocalPCMBlockState	@380
+
+	SsmBlockRemoteCh			@381
+	SsmUnblockRemoteCh			@382
+	SsmGetRemoteChBlockStatus	@383
+
+	SsmBlockRemotePCM			@384
+	SsmUnblockRemotePCM			@385
+	SsmGetRemotePCMBlockStatus	@386
+
+	SsmSetRxDtmfHandler			@387
+		
+	SsmSetDTMFStopPlayCharSet	@388
+	SsmGetDTMFStopPlayCharSet	@389
+
+	SsmSetDTMFStopRecCharSet	@390
+	SsmGetDTMFStopRecCharSet	@391
+
+	SsmSetHangupStopRecFlag		@392
+	SsmSetHangupStopPlayFlag	@393
+
+	SsmPlayMemBlock				@394
+	SsmStopPlayMemBlock			@395
+
+	SsmRecordMemBlock			@396
+	SsmStopRecordMemBlock		@397
+	
+	SsmCheckRecord				@398
+
+	SsmGetMtp3State				@399
+
+	SsmQueryOpToneAnalyze		@400	
+	SsmQueryOpRingDetect		@401
+	SsmQueryOpBlockRemoteCh		@402
+	SsmQueryOpADC				@403
+	
+	SsmCheckActualPickup		@404
+	
+	SsmStartRcvFSK_II			@405
+	SsmClearRcvFSKBuf			@406
+
+	SsmSendToneEx				@407
+
+	SsmISDNSetDialSubAddr		@408
+	SsmISDNSetTxSubAddr			@409
+	SsmISDNGetTxCallerSubAddr	@410
+	SsmISDNGetSubAddr			@411
+	SsmISDNGetCallerSubAddr		@412
+	SsmISDNGetDisplayMsg		@413
+	SsmISDNSetHangupRzn			@414
+
+	SsmGetMtp3StateEx			@415
+
+	SsmStartRecognize			@416
+	SsmGetResultCount			@417
+	SsmGetCurSens				@418
+	SsmGetResult				@419
+	SsmGetNResult				@420
+	SsmSetSil					@421
+	SsmSetRecoSound				@422
+	SsmSetRecoTime				@423
+
+	SsmGet1stPhoNumStr			@424
+	SsmGet1stPhoNumLen			@425
+
+	SsmGetPciSerialNo			@426
+
+	SsmSetASTOD					@427
+	SsmGetASTOD					@428
+
+	SsmSetDV					@429
+	SsmGetDV					@430
+
+	SsmSetFlag					@431
+	SsmGetFlag					@432
+	
+	SsmISDNGetStatus			@433
+
+	SsmTransFskData				@434
+
+	SsmGetWaitAutoDialAnswerTime	@435
+	SsmSetWaitAutoDialAnswerTime	@436
+
+	SsmSetPickupNow				@437
+
+	SsmSetPolarState			@438
+	SsmGetPolarState			@439
+
+	SsmGetIntCount				@440
+
+;add mjb for op-playdest 2002.08.29
+	SsmSetPlayDest				@441
+
+;add by wangjiang for cPCI 2003.5.22
+	SsmStartBoard				@450
+	SsmStopBoard				@451
+
+;add by wangjiang 2003.6.13
+	SsmSetChState				@460
+
+;soft-fax 2002.07.03
+	SsmFaxGetChState			@500
+	
+	SsmGetToneValue				@501
+	SsmSetToneValue				@502
+	SsmSetListenMode			@503
+	SsmRecToFileA				@504
+;added by ouyang 2002.12.6
+	SsmSetUnimoduleState        @505
+
+	SsmGetLastErrMsgA			@506
+	SsmGetDtmfStrA				@507
+	SsmGetCallerIdA				@508
+	SsmGetPhoNumStrA			@509
+	SsmGet1stPhoNumStrA			@510
+
+;add by wangjiang 2002.12.25
+	SsmGetDataBytesPlayed		@511
+
+;add by wangjiang 2002.12.28 for open conference
+	SsmLinkFrom					@512
+	SsmStopLinkFrom				@513
+	SsmLinkFromEx				@514
+	SsmGetOverallEnergyAllCh	@515
+	SsmLinkFromAllCh			@516
+	SsmUnLinkFromAllCh			@517
+
+;added by mjb for 放音上总线的数据是否录回来 2003.01.14
+	SsmSetRecBack				@518
+
+;Added by xxb for 模拟电话线被叫摘机检测新算法,2003.2.27	
+	SsmSetCalleeHookDetectP		@519
+	SsmGetCalleeHookDetectP		@520
+
+;+++BEGIN+++ Added by xxb for 模拟电话线相对能量算法检测被叫摘机不适用于调用SsmTxDtmf()外拨及二次拨号,2003.3.7
+	SsmStartPickupAnalyze		@521
+	SsmGetPickup				@522
+;+++END+++ Added by xxb for 模拟电话线相对能量算法检测被叫摘机不适用于调用SsmTxDtmf()外拨及二次拨号,2003.3.7
+
+;+++start+++added by xxh 2003.03.25 for 北京强讯全频能量标识输出
+	SsmSetOvrlEnrgLevel			@523
+	SsmGetOvrlEnrgLevel			@524
+	SsmSetOvrlEnrgDtrmTime		@525	
+;+++end+++	added by xxh 2003.03,25 for 北京强讯,全频能量标识输出
+
+;++Start++added by ouyang for adjustfilter,2003.3.19
+	SsmSetEchoCancelDelaySize   @526
+	SsmGetEchoCancelDelaySize   @527
+;++End++added by ouyang for adjustfilter,2003.3.19
+
+;added by xxh for 增加指定页发送传真, 2003.4.15
+	SsmFaxStartSendEx			@528
+
+;added by xxh for open bus, 2003.6.24
+	SsmLinkToBus				@529
+	SsmUnLinkToBus				@530
+	SsmLinkFromBus				@531
+	SsmUnLinkFromBus			@532
+
+;added by xxh for 混合放音, 2003.6.24
+	SsmListenToPlay				@533
+	SsmUnListenToPlay			@534
+
+;//appened by xxb,for BargIn录音回退, 2003.06.24	
+	SsmRecToFileEx				@535
+;appended by xxb, for 坐席振铃时发送FSK主叫,2003.6.26
+	SsmStartRingWithFskCID		@536
+
+;add by wangjiang 2003.7.3
+	SsmGetChHdInfo				@537
+	SsmGetConfChInfo			@538
+
+;add by wangjiang 2003.7.24 for 杭州亿利
+	SsmSetWaitDtmfEx			@539
+	SsmCancelWaitDtmf			@540
+
+;added by ouyang for spy,2003.7.28
+	SpyGetState              @541
+	SpyGetCallerId           @542
+	SpyGetCalleeId           @543
+	SpyGetCallInCh           @544
+	SpyGetCallOutCh          @545
+	SpyGetMaxCic             @546
+	SpyRecToFile             @547
+	SpyStopRecToFile         @548
+	SpyGetLinkStatus         @549
+
+;added by cqb 2003.9.12 for SHCTI030902
+    SsmGetPlayedTimeEx			@550	;计算已经完成放音的时间从文件头开始
+	SsmGetPlayingFileInfo		@551	;获取当前正在放音文件的信息，如编码格式、整个放音文件的持续时间(毫秒)
+
+;add by JK Shi 2003.9.25
+	SsmGetAppChId			@552
+	
+;added by xxh for LinkFrom_vol, 2003.11.21
+	SsmLinkFromBusEx			@553
+
+;added by ouyang for 提供主叫限制,2004.03.16
+	SsmAutoDialEx				@554
+
+;added by xxh for 10f, 2004.5.16
+	SsmSetNoModuleChBusRec		@555
+
+;added by xxh for improve tif, 2004.6.2
+	SsmFaxSendMultiFile			@556
+
+	SsmGetMtp2Status            @557
+
+
+;//add by JK Shi for 设置原主叫号码, begin
+	SsmSetTxOriginalCallerID	@558
+;//add by JK Shi for 设置原主叫号码, end
+
+;added by xxh for close all play, 2004.7.26
+	SsmStopPlay					@559
+
+;added by xxh for send cid to user, 2004.8.20
+	SsmStartRingWithCIDStr		@560
+	
+	SsmSetEvent				@561
+	SsmWaitForEvent			@562
+	SsmGetEvent				@563
+	SsmStartTimer			@564
+	SsmStopTimer			@565
+
+;added by xxh for multi fax, 2004.10.13
+	SsmFaxSendMultiFileEx		@566
+;added by xxb, for 多个接收结束字符,2004.10.20
+	SsmSetWaitDtmfExA		@567
+;added by mengjin for 动态设置主叫用户类别,2004.11.22    
+	SsmSetISUPCAT           @568
+;added by xxh for SsmValidateGrpId, 2004.12.28
+	SsmValidateGrpId		@569
+;added by yxh for 2B+D, 2004.12.23
+	DTRGetLCDStr			@570
+	DTRSetMixerVolume		@571
+	DTRGetMixerVolume		@572
+
+;added by xxb, for SsmClearChBusLink, 2005.02.02
+	SsmClearChBusLink		@573
+
+;added by xxb, for 开放DSP本地放音增益系数接口, 2005.02.28
+	SsmSetPlayGain			@574
+
+;add by JK Shi for Isdn消息输出,begin
+	SsmGetIsdnMsu			@575
+	SsmSendIsdnMsu			@576
+;add by JK Shi for Isdn消息输出,end
+
+;added by xxb, for get ISUP/ISDN release reason,2005.03.30	
+	SsmGetReleaseReason		@577
+	SsmPutUserEvent			@578
+	
+;added by cxq for Tcap and Sccp, 2005.04.28
+	SsmUserSendMessageToTcap		@579
+	SsmUserGetTcapDlgMessage		@580
+	SsmUserGetTcapCmpMessage		@581
+	SsmUserGetLocalMessage			@582
+	SsmUserGetISMState				@583
+	SsmStartTcap					@584
+	SsmTcapGetErrorMsg				@585
+
+;added by cxq for query format,2005.05.17
+	SsmQueryPlayFormat				@586
+	SsmQueryRecFormat				@587
+;added by xxb,for API get CPG msu,2005.05.27.
+	SsmIsHaveCpg					@588
+	SsmGetCpg						@589
+;added by yxh for ChkSendTone, 2005.06.08
+	SsmChkSendTone					@590
+
+;added by xxh for SsmFaxGetAllBytes, 2005.5.20
+	SsmFaxGetAllBytes		@591
+	SsmFaxGetSpeed			@592
+
+;added by yxh for SetPcmClockMode, 2005.06.28
+	SsmSetPcmClockMode		@593
+
+;added by cxq for ISUP用户部分参数设置,05.06.08
+	SsmGetIsupUPPara				@594
+	SsmSetIsupUPPara				@595
+	SsmSendIsupMsg					@596
+
+;added by xxh for provise interface of RecPlay En, 2005.7.12
+	SsmGetRecPlayEnergy				@597
+
+;added by xxb, for new no voice res circuit,2005.07.28 
+	ShgGetCallerId			@600
+	ShgGetCallerIdA			@601
+	ShgClearCallerId		@602
+	ShgPickup				@603
+	ShgHangup				@604
+	ShgSearchIdleCallOutCh	@605
+	ShgAutoDial				@606
+	ShgAppendPhoNum			@607
+	ShgChkAutoDial			@608
+	ShgGetAutoDialFailureReason	@609
+	
+	ShgQueryLocalChBlockState	@611
+	ShgBlockLocalCh				@612
+	ShgUnblockLocalCh			@613
+	ShgQueryLocalPCMBlockState	@614
+	ShgBlockLocalPCM			@615
+	ShgUnblockLocalPCM			@616
+	ShgBlockRemoteCh			@617
+	ShgUnblockRemoteCh			@618
+	ShgGetRemoteChBlockStatus	@619
+	ShgBlockRemotePCM			@620
+	ShgUnblockRemotePCM			@621
+	ShgGetRemotePCMBlockStatus	@622
+	ShgGetChState				@623
+	ShgGetChStateKeepTime		@624
+	ShgGetPendingReason			@625
+	ShgGetPhoNumLen				@626
+	ShgGetPhoNumStr				@627
+	ShgGetPhoNumStrA			@628
+	ShgGet1stPhoNumLen			@629
+	ShgGet1stPhoNumStr			@630
+	ShgGet1stPhoNumStrA			@631
+	ShgEnableAutoSendKB			@632
+	ShgGetAutoSendKBFlag		@633
+	ShgSetKB					@634
+	ShgSetTxCallerId			@635
+	ShgGetTxCallerId			@636
+	ShgGetKB					@637
+	ShgSetISUPCAT				@638
+	ShgHangupEx					@639
+;added by yxh for GetDKeyStr, 2005.09.02
+	DTRGetDKeyStr				@640
+;added by LCL for RingCounter,2005.09.19
+    SsmCheckSendRing			@641
+;added by yxh for SimulantScene, 2005.09.27
+	DTRSendRawData2A3			@642
+;added by cxq for 呼入通道所对应的link组,05.10.25
+	SsmGetInboundLinkSet		@643
+
+;added by xxh for added by xxh for SetListenVlmInConf, 2005.11.16
+	SsmSetListenVlmInConf		@644
+;added by xxb, for 051123-new-郑州易得华-摘机函数能设置发计费或免费的ACM,2005.11.29
+	SsmPickupANX				@645
+;added by xxb, for 051116-new-北京亚库-实现从IAM消息里取转呼的原因值,2005.12.02
+	SsmGetRedirectionInfReason	@646
+;added by yxh for 051121-new-北京慧点-使用9052、9030芯片的卡增加读写EEPROM中固定8字节接口, 2005.12.06
+	SsmReadBoardEepromShareSection	@647
+	SsmWriteBoardEepromShareSection	@648
+
+;added by cxq, for Isup 主叫号码参数设置, 2005.12.06
+	SsmSetIsupFlag				@649
+	SsmGetIsupFlag				@650
+
+;added by cxq for E_CHG_SpyState事件, 2005.11.18	
+	SpyChToCic					@651
+;added by xxb, for 051220-bug-西安德高-ISUP释放原因透传,2006.2.7
+	SsmHangupEx					@652
+;added by xxb for 060215-new-北京讯鸟-支持通道的计时器功能,2006.2.15
+	StartTimer					@653
+	ElapseTime					@654
+;added by mengjin for USB卡Line0输出, 2006.03.13
+    SsmSetLine0OutTo            @655
+;added by yxh for DTRGetLCDStrA, 2006.04.14
+	DTRGetLCDStrA			@656
+;added by xxh for SsmGetCallerName, 2006.6.29
+	SsmGetCallerName			@657
+
+;added by cxq for Tup 呼叫获取摘机信息, 2006.06.21
+	SsmGetTupFlag				@658
+;added by xxb,for 060405-new-上海欣国-Isup驱动提供UserTouserInfo参数的配置项,2006.08.23
+	SsmSetIsupParameter			@659
+	SsmGetIsupParameter			@660
+;added by sh for SsmRecToFileB, 2006.07.28
+	SsmRecToFileB				@661
+;Added by xxh for support 240A, 2006.2.14
+	ShvLinkToBus				@662
+	ShvUnLinkToBus				@663
+	ShvLinkFromBus				@664
+	ShvUnLinkFromBus			@665
+	ShvSetVoiceEffect			@666
+	ShvGetVoiceEffect			@667
+	SsmGetMaxVCh				@668
+	SsmGetMaxFreeVCh			@669
+	SsmBindVCh					@670
+	SsmUnBindVCh				@671
+	ShvGetLinkToBus				@672
+	SsmSetVoiceEffect			@673
+	SsmGetVoiceEffect			@674
+
+;added by cxq for SS7监控原始信令, 2007.07.31
+	SsmGetSs7SpyMsu				@675
+	SsmSetTupParameter			@676
+	SsmIsupSendUsr				@677
+	SsmIsupGetUsr				@678
+
+;added by xxh for rcv 512 Fsk, 2006.12.08
+	SsmStartRcvFSK_III			@679
+;added by xxh for Write Api to Log, 2006.12.11
+	SsmSetLogOutput				@680
+;added by lgj for 24DST Release, 2007.01.15
+	SsmGetDllVersion			@681
+	SsmWaitForEventA			@682
+	SsmGetEventA				@683
+	SsmPutUserEventA			@684
+	DTRClearDKeyStr				@685
+
+;add by JK for 1#信令接续中支持发送cas信号, begin
+	SsmSetSendCASFlag			@686
+	SsmGetSendCASFlag			@687
+
+;added by cxq for 通道支持内存索引放音的语音加载, 2006.09.13
+	SsmLoadChIndexData			@688
+	SsmFreeChIndexData			@689
+
+;added by cxq for Send ss7 msu, 2007.03.02
+	SsmSendSs7MsuEx				@690
+
+;added by lgr for 070314-new-上海梁江－新增SsmSendR2Ex(ch,ms)函数，达到精确控制发送R2脉冲信号
+	SsmSendR2Ex					@691
+;added by sh for 新增获取编程模式的函数, 2007.6.12
+	SsmGetEventMode				@692
+;added by lgj for add SsmTxFlashEx, 2007.06.25
+	SsmTxFlashEx				@693
+;added by lgj for CPU 100%, 2007.06.26
+	SsmGetInterEventType		@694
+
+;added by xxh for support ECM, 2007.2.27
+	SsmFaxGetMode				@695
+	SsmFaxSetTransMode			@696
+
+;++START++	added by sniffxu for SHN Card and update by zyq 2007.10.15  
+	SsmIpGetSessionCodecType	@697
+	SsmIpSetForwardNum			@698
+	SsmIpInitiateTransfer		@699
+;++ END ++	added by sniffxu for SHN Card and update by zyq 2007.10.15
+; +++Start+++ added by hunnad for get contact url from invite message, 2007.11.6
+	SsmIpGetMessageField		@700
+; +++End+++ added by hunnad for get contact url from invite message, 2007.11.6
+
+
+;added by sh for 新增函数设置ISDN主叫号码是否显示,2008-01-15
+	SsmISDNSetCallerIdPresent	@701	
+
+
+;add by JKS for 万腾-得到号码类型 2007.12.10, 0
+	SsmSetNumType				@702
+	SsmGetNumType				@703
+;add by JKS for 万腾-得到号码类型 2007.12.10, 1
+
+
+;//add by JK for 强讯-计费 2007.12.10
+	SsmSetCharge				@704
+;//add by JK for 强讯-计费 2007.12.10
+
+
+;add for 大连天信-接收用户自定义主叫号码, 2006-11-21
+	SsmGetUserCallerId			@705
+;added by xxh for setcontact in conf
+	SsmSetContactInConf			@706
+; +++Start+++ added by liyun, 2007.12.28
+        SsmSetInterEventType                    @707
+; +++end+++ added by liyun, 2007.12.28	
+;added by xxh for 240D for FAx, 2008.2.28
+
+
+	SsmFaxGetFailReason			@708
+;added by xxh for SC-847, 2008.5.6
+	SsmFaxGetDcnTag				@709
+
+
+;+++START+++ Add by pgy for SC-190 真人摘机检测,2008/06/12[origin code by schuhwy]
+	SsmGetAMDResult					@710
+	SsmClearAMDResult			@711
+	SsmControlAMD				@712
+;+++END+++ Add by pgy for SC-190 真人摘机检测,2008/06/12[origin code by schuhwy]
+
+	SsmGetCbChStatus			@713
+;+++start+++	added by wangfeng for DST-24B Release, 2009.06.09
+	SsmRecRawData				@714
+	SsmStopRecRawData			@715
+	SsmSetRecRawCtrl0			@716
+	SsmSetRecRawCtrl1			@717
+	SsmStartRecBitFlow			@718
+	SsmStopRecBitFlow			@719
+	SsmGetDstChSNRofUplink		@720
+	SsmGetDstChSNRofDownlink	@721
+	SsmDstGetWorkMode			@722
+;+++ end +++	added by wangfeng for DST-24B Release, 2009.06.09
+	SpyGetCallerType			@723
+	SpyGetCalleeType			@724
+	SsmSetRingPeriod			@725
+	SpyGetHangupInfo			@726
+
+;sc-4236
+	SsmGetDstChVoltageState		@727
+
+;added by wangfeng for sc-5268获取ISDN信令中Facility消息的RedirectNum, 2010.09.07
+	SsmGetRedirectionInfNum		@728
+
+	SsmGetChStateEx				@729
+	SpyGetStateEx				@730
+	SsmStopCurrentWork			@731
+	SsmStopChannel				@732
+	SsmGetIsAnalogToRec			@733
+	SsmGetPcm32LineState		@734
+	SpyCicToCh					@735
+
+
+
+	SsmSipSubScribe				@802
+	SsmIpUpdateSystem			@803
+;added by qiweiguang for  	 SC-2117
+	SsmSipSetTxUserName			@804
+;added by netwolf for SC-3015
+	SsmSipGetBoardRegStatus	    	@805
+	SsmSipGetReferStatus		@806
+	SsmSipGetChRegStatus			@807
+
+;added by hcq for SC-1939, 2008.11.18
+SsmSipMultiChRegister        @808
+;+++start+++ added by netwolf for sc-4454 兼容5100以前的发布版本
+	SsmIpGetUsingCodecType		@809
+;+++ end +++ added by netwolf for sc-4454 兼容5100以前的发布版本
+;added by wza for 240B Card 2007.12.24
+	SsmSipBoardRegister			@810
+	SsmSipChRegister			@811
+		
+;//+++start+++ added by yjl for SC-2816	配置项VoiceEnergyMinValue相应函数,2009/04/23
+	SsmSetVoiceEnergyMinValue	@812
+	SsmGetVoiceEnergyMinValue	@813
+;//+++ end +++ added by yjl for SC-2816	配置项VoiceEnergyMinValue相应函数,2009/04/23
+
+;added by wangfeng for sc-2459, 2009.04.03
+	SsmDstSetFlag				@814
+	SsmSendSs7Mtp2Msu		@815
+	SsmGetMaxSs7link		@816
+	SsmSetTxRedirectingNum		@817
+	SpyGetConId				@818
+
+;//add by JK for for sc-3041, obtain user-user information, 3-6-09
+	SsmGetUserInfo			@819
+;added by hcq for SC-1939, 2008.11.18
+	SsmSetRecordAndPlayUseAsIp	@820
+	SsmGetRecordAndPlayUseAsIp	@821
+;+++START+++added by gaoliang for sc-2643 改进当前日志输出情况/2009/05/14
+	SsmSetLogEnable				@822
+	SsmSetLogAttribute			@823
+	SsmSetApiLogRange			@824
+	SsmGetLogAttribute			@825
+;added by sh for 获取PROGRESS消息, 2008-03-27
+	SsmISDNGetProgressMsg		@826
+	SsmSetPcmPowerDown			@827
+;+++END+++added by gaoliang for sc-2643 改进当前日志输出情况/2009/05/14
+	SsmISDNSetDialSubAddrEx		@828
+	SsmISDNSetTxSubAddrEx		@829
+	SsmGetTupParameter			@830
+
+	SsmGetIsdnParameter			@831
+	SsmSetIsdnParameter			@832
+	SsmSetUserInfo				@833
+	SsmSipRegisterIgnoreBId		@834
+	SsmSipGetRegStatus			@835
+	SsmSipSetRegisterInfo		@836
+	SsmSetIpFlag			@910
+;序号920 -949 为IP资源卡专用
+	SsmLockMediaCh			@920
+	SsmGetMediaChParam		@921
+	SsmOpenMediaCh			@922
+	SsmCloseMediaCh			@923
+	SsmUnlockMediaCh		@924
+	SsmUpdateMediaCh		@925
+	SsmIPGetStunPublicIP    @950
+
+	SsmGetBoardName         @951
+	SsmGetCallBackRingCount         @952
+	SsmClearRxMFBuf			@953
+	SsmGetMFStr				@954
+; +++start+++ added by yy for SC-5215, 2010.08.24
+	SsmSetWaitAutoDialAnswerTimeEx @955
+;added by xxh for StopplayEx CTI-81, 2011.5.17
+	SsmStopPlayMemEx		@956
+	SsmStopPlayFileEx		@957
+
+;//add by fw for sc-4536, 2010.4.6
+	SpyRecToMem				@958
+	SpyStopRecToMem			@959
+	SpySetRecVolume			@960
+	SpySetRecMixer			@961
+	SpyRecToFileA			@962
+	SpyRecToFileB			@963
+
+; +++start+++ added by dwf for DS-5187 ,2011.12.12
+	SsmIpGetBoardMacAddress	        @964
+; +++ end +++ added by dwf for DS-5187 ,2011.12.12
+;+++++START+++++ added by yjl for SC-1915, 2008.11.12
+	SsmRecStereoToFile			@965
+	SsmStopRecStereoToFile		@966
+	SsmChkStereoToFile				@967
+;+++++ END +++++ added by yjl for SC-1915, 2008.11.12
+	SsmSs7Mtp2CmdCtrl			@968
+
+;added by JK Shi for 北京强讯,2005.7.18
+	SsmCheckIsdnMsu			@987
+;added by xxb, for Tup被叫锁定,2005.07.19
+	SsmSetCalleeHoldFlag	@988
+
+	SsmFaxSetCodeMode		@989
+	SsmFaxGetCodeMode		@990
+	SsmStartCtiEx			@991
+;added by xxj for MN-556 通道速度分开设置 2012.09.18 
+	SsmFaxSetChSpeed		@992 
+;added by xiaxinjun for OS-1669 2012.07.17
+	SsmStartCti_ss7d		@993
+	SsmCloseCti_ss7d		@994
+
+;+++start+++ added by netwolf for SynIPR,2011.05.23
+;序号1000 -- 1100为VOIP录用专用API
+	SsmIPRGetRecSlaverCount			@1000
+	SsmIPRGetRecSlaverList			@1001
+	SsmIPRGetRecSlaverInfo			@1002
+	SsmIPRStartRecSlaver			@1003
+	SsmIPRCloseRecSlaver			@1004
+	SsmIPRActiveSession				@1005
+	SsmIPRDeActiveSession			@1006
+	SsmIPRSetRecVolume				@1007
+	SsmIPRSetInBandDTMFChkFlag		@1008
+	SsmIPRGetInBandDTMFChkFlag		@1009
+	SsmIPRSetMixerType				@1010
+	SsmIPRGetMixerType				@1011
+	SsmIPRAddProtocol				@1012
+	SsmIPRRmvProtocol				@1013
+	SsmIPRGetStationCount			@1014
+	SsmIPRGetStationList			@1015
+	SsmIPRGetStationInfo			@1016
+	SsmIPRSendSession				@1019
+	SsmIPRStopSendSession			@1020
+	SsmIPRGetSessionInfo			@1021
+	SsmIPRSetMonitorType			@1022
+	SsmIPRAddStationToMap			@1023
+	SsmIPRRmvStationFromMap			@1024
+	SsmIPRChkFoward					@1025
+	SsmIPRGetProtocol				@1026
+	SsmIPRActiveAndRecToFile		@1027
+	SsmIPRDeActiveAndStopRecToFile	@1028
+;+++end +++ added by netwolf for SynIPR,2011.05.23
+
+;+++start+++ add by cyq for iprr and ipra 2011.08.16
+	SsmGetUSBKeySerial              @1029
+	SsmIsBoardIPR                   @1030
+	SsmIPRGetSessionID              @1031
+	SsmIPRGetMonitorType            @1032
+	SsmIPRGetPTWithSessionID        @1033
+	SsmIPRConnectToSlaver           @1034
+;+++ end +++ add by cyq for iprr and ipra 2011.08.16
+    SsmIPRRmvStationFromMapEx       @1035 
+	SsmIPRAddStationToMapEx         @1036
+	SsmIPRGetStationInfoEx          @1037
+
+;注意事项:已有函数的函数名称和序号均不可修改或者删除!
+
+
+
+	SsmSetHangupReason      @1038
+;added by jince for OS-1827,2012.08.21
+	SsmSipMsgSetHeader      @1039
+	SsmIpGetMessageFieldA   @1040
+	SsmSetRcvRegisterCallBack       @1041
+
+	SsmIPRGetCallInfo               @1042
+
+	SsmIPGetCallerId                @1043
+
+	SsmSipSetInviteInfo				@1044
+
+	SsmGetLocalChBlockStatus	    @1045
+
+;added by ykf for OS-46644,2016.09.19
+	SsmSetRtpEncrypt	    		@1046
+
+;added by ykf for OS-9919,2017.04.05
+	SsmPhoSendR2	    			@1047
+	SsmSetRegisterToRemoteCallBack	@1048

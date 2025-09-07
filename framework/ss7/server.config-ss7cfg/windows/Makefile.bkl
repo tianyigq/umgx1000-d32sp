@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<makefile>
+
+  <exe id="drivers.framework.ss7.server.config [ss7cfg]" template="default">
+    <!-- Settings -->
+    <exename>ss7cfg</exename>
+    <app-type>gui</app-type>
+    <define>_AFXDLL</define>
+    <set var="source_path">drivers/framework/ss7/server.config-ss7cfg/</set>
+    <define>_CRT_SECURE_NO_WARNINGS</define>
+    <!-- Source -->
+    <sources>$(source_path)CicSet.cpp</sources>
+    <sources>$(source_path)Client1.cpp</sources>
+    <sources>$(source_path)ShSS7ServerConfig.cpp</sources>
+    <sources>$(source_path)Dpc.cpp</sources>
+    <sources>$(source_path)ShSS7ServerConfigDlg.cpp</sources>
+    <sources>$(source_path)EnglishEditionLab.cpp</sources>
+    <sources>$(source_path)LinkSet.cpp</sources>
+    <sources>$(source_path)Link.cpp</sources>
+    <sources>$(source_path)StdAfx.cpp</sources>
+    <sources>$(source_path)ShSS7ServerConfig.rc</sources>
+    <headers>$(source_path)EnglishEditionLab.h</headers>
+    <headers>$(source_path)LinkSet.h</headers>
+    <headers>$(source_path)Dpc.h</headers>
+    <headers>$(source_path)resource.h</headers>
+    <headers>$(source_path)Client1.h</headers>
+    <headers>$(source_path)ShSS7ServerConfig.h</headers>
+    <headers>$(source_path)CicSet.h</headers>
+    <headers>$(source_path)ShSS7ServerConfigDlg.h</headers>
+    <headers>$(source_path)Link.h</headers>
+    <headers>$(source_path)StdAfx.h</headers>
+  </exe>
+
+</makefile>

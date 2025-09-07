@@ -1,0 +1,10 @@
+TOPDIR = $(shell cd ../../..; pwd)
+include $(TOPDIR)/rules.make-b60l
+CFLAGS += -fno-for-scope
+CFLAGS +=-DMARVELL_LINUX -DMARVELL_A9_LINUX -DB60L
+DLLNAME := libSs7Server.so
+SRCS=$(wildcard *.cpp)
+OBJS=$(patsubst %.cpp,%.o,$(SRCS))
+OBJS += $(COMPATOBJ)
+LIB +=-Wl,--version-script=api.map
+include $(TOPDIR)/common.make-b60l

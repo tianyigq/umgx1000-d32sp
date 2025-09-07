@@ -1,0 +1,739 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{147c5dc4-bf76-45ff-8bfe-c28f81403aef}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;rc;def;r;odl;idl;hpj;bat</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{5087e520-4b7f-4c76-987d-f77fcb0566f0}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{3ad75c62-c7c6-41ef-90ca-ac3c8ef90e63}</UniqueIdentifier>
+      <Extensions>ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe</Extensions>
+    </Filter>
+    <Filter Include="Source Files\octapi">
+      <UniqueIdentifier>{b1e5ee72-0727-4a13-8ebc-097a568ec8c0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="octvoc.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="software\common\octosal\source\porting\FreeRTOS\time.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\common\octosal\source\porting\linux\mutex.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\common\octosal\source\porting\linux\time.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\common\octosal\source\porting\win32\mutex.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\common\octosal\source\porting\win32\time.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\common\octrs232api\source\io_porting.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\common\octrs232api\source\io_porting_win32.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\common\octrs232api\source\rs232.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\common\octtransapi\octtransapi_eth\source\porting\linux\transport.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\transport.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\common\octtransapi\octtransapi_tcp\source\porting\linux\transport_tcp.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\common\octtransapi\octtransapi_tcp\source\porting\win32\transport_tcp.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\hwdeviceapi\gpio\porting\str9x\octstr9x_gpio.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\hwdeviceapi\gpio\porting\template\template_gpio.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\hwdeviceapi\spi\porting\str9x\octstr9x_spi.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\hwdeviceapi\spi\porting\template\template_spi.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\porting\linux\source\MediaOs.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\porting\win32\source\MediaOs.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\CircBuffer.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\FileIoBuffer.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\LogService.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\MediaStream.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\MediaStreamEngine.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\MediaStreamFileParser.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\MediaStreamFileParserH263.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\MediaStreamFileParserH264.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\MediaStreamFileParserMPEG4.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\MediaStreamFileParserRgb.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\MediaStreamFileParserRiff.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\MediaStreamFileParserTEMPLATE.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\MediaStreamFileParserYuv.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\MediaStreamH264Common.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\MediaStreamPacket.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\MediaStreamPacketAudio.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\MediaStreamPacketH264.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\MediaStreamPacketRgb.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\MediaStreamPacketTEMPLATE.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\MediaStreamPacketVideo.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\MediaStreamPacketYuv.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\MediaStreamPlayer.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\MediaStreamRecorder.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\OctMediaFseFunctionAPI.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octmedia\source\TrackBuffer.cpp">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octpod\embedded\source\octpodembeddedapi.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octpod\embedded\source\octpodembeddedapi_session.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octpod\embedded\source\octpodembeddedapi_sysbdi.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octvc1pktapi\source\pktapi_cnct.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octvc1pktapi\source\pktapi_helper.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octvc1pktapi\source\pktapi_inst.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octvc1pktapi\source\pktapi_pkt.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+    <ClCompile Include="software\octvc1pktapi\source\pktapi_sess.c">
+      <Filter>Source Files\octapi</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Common.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="octvoc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\include\octcommon_base.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octosal\include\octosal.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octrs232api\include\octrs232api.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\include\octtransapi.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\include\octtransapi_eth.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\include\octtransapi_eth_default.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\BaseTsd.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\bittypes.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\bucket_lookup.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\count_packets.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\Devioctl.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\Gnuc.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\ip6_misc.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\memory_t.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\normal_lookup.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\Ntddndis.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\Ntddpack.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\Packet32.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\pcap-bpf.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\pcap-int.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\pcap-stdinc.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\pcap.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\remote-ext.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\tcp_session.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\time_calls.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\tme.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\Win32-Extensions.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\transport_ext.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_tcp\include\octtransapi_tcp.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\common\octtransapi\octtransapi_tcp\include\octtransapi_tcp_default.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\hwdeviceapi\gpio\include\octgpio.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\hwdeviceapi\gpio\porting\str9x\octstr9x_gpio.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\hwdeviceapi\include\octdevice_base.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\hwdeviceapi\spi\include\octspi.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\hwdeviceapi\spi\porting\str9x\octstr9x_spi.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\octcodec\octcodec_fast_yuv.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\octcodec\octcodec_fast_yuv_swap.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\octcodec\octcodec_swap_hdrs.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\octcodec\octcodec_yuv_extended.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\octcodec\octcodec_yuv_extended_swap.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\octdev_devices.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\octdev_macro.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\octdev_rc_base.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\octdev_types.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\octdev_types_swap.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\octpkt\octpkt_hdr.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\octpkt\octpkt_hdr_swap.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\cpp\octvc1_cpp_api.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\cpp\octvc1_cpp_api_swap.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\cpp\octvc1_cpp_default.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\cpp\octvc1_cpp_id.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\cpp\octvc1_cpp_rc.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\cpp\octvc1_cpp_version.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\ctrl\octvc1_ctrl_api.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\ctrl\octvc1_ctrl_api_swap.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\ctrl\octvc1_ctrl_id.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\ctrl\octvc1_ctrl_version.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\main\octvc1_main_api.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\main\octvc1_main_api_swap.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\main\octvc1_main_default.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\main\octvc1_main_evt.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\main\octvc1_main_evt_swap.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\main\octvc1_main_id.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\main\octvc1_main_rc.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\main\octvc1_main_version.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\net\octvc1_net_api.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\net\octvc1_net_api_swap.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\net\octvc1_net_default.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\net\octvc1_net_evt.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\net\octvc1_net_evt_swap.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\net\octvc1_net_id.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\net\octvc1_net_rc.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\net\octvc1_net_version.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_app.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_base.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_buffer.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_cursor.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_cursor_swap.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_eth.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_fifo.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_generic_rc.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_handle.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_handle_swap.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_id2string.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_ip.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_licensing_rc.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_list.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_list_swap.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_mac.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_macro.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_msg.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_msg_swap.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_privacy.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_rc2string.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_swap_hdrs.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_tone.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_udp.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_vlan.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_vlan_swap.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvc1_vspmp.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvocnet_pkt.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\octvocnet_pkt_swap.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\pkt_api\octvc1_pkt_api.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\pkt_api\octvc1_pkt_api_default.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\pkt_api\octvc1_pkt_api_rc.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\pkt_api\octvc1_pkt_api_version.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\vspmp_vid\octvc1_vspmp_vid_api.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\vspmp_vid\octvc1_vspmp_vid_api_swap.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\vspmp_vid\octvc1_vspmp_vid_default.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\vspmp_vid\octvc1_vspmp_vid_evt.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\vspmp_vid\octvc1_vspmp_vid_evt_swap.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\vspmp_vid\octvc1_vspmp_vid_id.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\vspmp_vid\octvc1_vspmp_vid_rc.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\vspmp_vid\octvc1_vspmp_vid_version.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\vspmp_voc\octvc1_vspmp_voc_api.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\vspmp_voc\octvc1_vspmp_voc_api_swap.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\vspmp_voc\octvc1_vspmp_voc_default.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\vspmp_voc\octvc1_vspmp_voc_evt.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\vspmp_voc\octvc1_vspmp_voc_evt_swap.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\vspmp_voc\octvc1_vspmp_voc_id.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\vspmp_voc\octvc1_vspmp_voc_rc.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\include\vocallo\vspmp_voc\octvc1_vspmp_voc_version.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\include\fse\octmedia_fse_api.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\include\fse\octmedia_fse_api_priv.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\include\fse\octmedia_fse_default.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\include\fse\octmedia_fse_default_priv.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\include\fse\octmedia_fse_evt.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\include\fse\octmedia_fse_evt_priv.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\include\fse\octmedia_fse_id.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\include\fse\octmedia_fse_id_priv.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\include\fse\octmedia_fse_rc.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\include\fse\octmedia_fse_rc_priv.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\include\fse\octmedia_fse_version.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\include\octmedia_base.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\include\octmedia_fse_function.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\include\octmedia_id2string.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\include\octmedia_id2string_priv.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\include\octmedia_msg.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\include\octmedia_rc2string.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\porting\MediaOs.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_CircBuffer.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_FileIoBuffer.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_LogService.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_MediaStream.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_MediaStreamEngine.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_MediaStreamFileParser.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_MediaStreamFileParserH263.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_MediaStreamFileParserH264.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_MediaStreamFileParserMPEG4.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_MediaStreamFileParserRgb.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_MediaStreamFileParserRiff.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_MediaStreamFileParserTEMPLATE.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_MediaStreamFileParserYuv.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_MediaStreamH264CommonDefine.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_MediaStreamPacket.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_MediaStreamPacketAudio.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_MediaStreamPacketH264.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_MediaStreamPacketRgb.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_MediaStreamPacketTEMPLATE.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_MediaStreamPacketVideo.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_MediaStreamPacketYuv.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_MediaStreamPlayer.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_MediaStreamRecorder.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_MediaStreamRemote.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_MediaStreamYUVCommonDefine.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octmedia\_include\_TrackBuffer.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octpod\embedded\include\octpod_session.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octpod\embedded\include\octpod_sys_bdi.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octpod\include\octpodapi.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octpod\include\octpodapi_default.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octpod\include\octpodapi_rc.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octpod\include\octpodapi_rc2string.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octpod\include\octpodapi_version.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octvc1pktapi\include\pktapi_cnct.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octvc1pktapi\include\pktapi_common.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octvc1pktapi\include\pktapi_helper.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octvc1pktapi\include\pktapi_inst.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octvc1pktapi\include\pktapi_pkt.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+    <ClInclude Include="software\octvc1pktapi\include\pktapi_sess.h">
+      <Filter>Source Files\octapi</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="OCTVOC_SOURCE.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="software\octpod\embedded\octpod_readme.html">
+      <Filter>Source Files\octapi</Filter>
+    </None>
+    <None Include="software\octvc1pktapi\octvc1pktapi.def">
+      <Filter>Source Files\octapi</Filter>
+    </None>
+  </ItemGroup>
+</Project>

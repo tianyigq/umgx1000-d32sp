@@ -1,0 +1,11 @@
+all:
+	(cd ../2120; make clean;make)
+	(cd ../3016; make clean;make)
+	(cd ../sbc200; make clean;make)
+	(cd ../sbc60; make clean;make)
+	(cd ../sbo500; make clean;make)
+	(cd ../3064mo; make clean;make)
+	(cd ../2000mo; make clean;make)
+	(cd ../sr500; make clean;make)
+	(cd ../2060l; make clean;make)
+	(cd ../sr120; make clean;make)

@@ -1,0 +1,27 @@
+TOPDIR := $(shell cd ../..; pwd)
+include $(TOPDIR)/rules.make-umg4em
+
+$(shell rm -rf *.o)
+DEBUGFLAG=-O2 -DOCT_LINUX -DS905X_LINUX
+CFLAGS +=  -DOCT_LINUX -DMARVELL_LINUX -DMARVELL_A9_LINUX -DS905X_LINUX -DB60L -DUMG4EM
+ifeq ($(usb),y)
+	DLLNAME := libshdusb.so
+	CFLAGS +=  -DOCT_LINUX
+else
+	DLLNAME += libshdpci.so
+endif
+OBJS += $(COMPATOBJ)
+OBJS += $(FIFOUSEROBJ)
+OBJS += $(DSTUSEROBJ)
+OBJS += $(MD5OBJ)
+OBJS += HwDLL.o
+OBJS += AuthManager.o
+OBJS += HwRTP.o
+OBJS += port.o
+OBJS += logfile.o
+OBJS += device.o
+$(shell cp ../../../Setup/k210/out/umg4em/libsynrtps.a.5.3.21 libsynrtps.a)
+LIB += -L./ -lsynrtps -Wl,--version-script=api.map
+INCLUDES += -I ../../protocol/voip.sip-synrtp
+
+include $(TOPDIR)/common.make-umg4em

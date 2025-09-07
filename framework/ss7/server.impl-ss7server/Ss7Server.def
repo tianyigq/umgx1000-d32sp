@@ -1,0 +1,13 @@
+LIBRARY		Ss7Server
+EXPORTS         
+	StartSs7Server
+	CloseSs7Server
+	GetServerInfo
+	GetClientInfo
+	GetSs7LinkInfo
+	GetLinkSetInfo
+	GetDpcLinkInfo
+	GetSs7ErrMsg
+	GetMsuQueue
+	GwSwitch
+

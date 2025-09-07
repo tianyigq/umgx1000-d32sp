@@ -1,0 +1,263 @@
+LIBRARY		
+EXPORTS		
+			HwGetDllVersion
+			HwQuery
+			HwInitBoard
+			HwCloseBoard
+			HwIsr
+			HwGetMaxCh
+			HwGetErrMsg
+			HwGetBoardType
+			HwGetChType
+			HwGetCodecType
+			HwGetSerialNo
+
+			HwGetDfltPlayCodec
+			HwSetPlayVolume
+			HwSetDSPF
+			HwSetBISPF
+			HwGetDSPF
+			HwGetBISPF
+			HwStartPlay
+			HwStopPlay
+			HwSetStopPlayOffset
+			HwSetPlayDest
+			HwGetPlayOffset
+			HwGetPlayedLen
+
+			HwGetDfltRecCodec
+			HwSetRecVolume
+			HwSetRecMixer
+			HwGetRecMixer
+            HwSetRecAGC
+			HwGetRecAGCSwitch
+			HwStartRecord
+			HwStopRecord			
+			HwGetRecOffset
+			HwGetRecordedLen			
+						
+			HwLinkToBus
+			HwUnLinkToBus
+			HwLinkFromBus
+			HwUnLinkFromBus		
+			HwSetLinkFromBusVolume
+
+			HwGetAccreditId
+
+			HwGetPcmNumber
+			HwGetPcmRcvrMode
+			HwGetPcmSSxMode
+			HwGetPcmTS16UseMode
+			HwGetPcmChCallType
+			HwGetPcmAutoCallConfig
+
+			HwGetTxTonePara
+			
+			HwCont812Resistor
+			HwGetSlotNum
+
+			HwPcmTsToBCh
+
+			HwSetDTMFStopPlayCharSet
+			HwGetDTMFStopPlayCharSet
+			HwSetDTMFStopRecCharSet
+			HwGetDTMFStopRecCharSet
+			HwChkRecord
+			HwGetHSRF
+			HwGetHSPF
+
+			HwGetFlag
+			HwSendMsgToSys
+			HwRegisterFun
+
+			HwChkTxFlash			
+			HwGetHookFlag
+			
+			HwStartRingDetect
+			HwCloseRingDetect
+			HwGetRingFlag
+			HwStartFZDetect
+			HwCloseFZDetect
+			HwGetPolarRvrs
+			HwInitCallerIdAnalizer
+			HwStartCallerIdReceiver
+			HwCloseCallerIdReceiver
+			
+			HwGetEchoKillerRatio			
+			HwSwitchAdaptiveFilter
+			HwSwitchAdaptiveFilterStudy
+			HwGetAdaptiveFilter
+			HwGetAdaptiveFilterStudy	
+			HwSaveEchoKillerPara
+			HwSetMicGain
+			HwGetMicGain			
+
+			HwGetCallerIdStyle			
+			HwGetIsHangupDtrmVoltage
+			HwGetIgnoreLineVoltageFlag
+			HwSetPolarState
+
+;add by mjb 2002.05.28 for soft-fax
+			HwWriteTxBuf
+			HwWriteTxBuf_S
+			HwWriteTxBuf_C
+			HwReadRxBuf
+			HwGetRxBufLen
+			HwGetTxBufLen
+			HwGetTxBufRemain
+			HwClearTxBuf
+			HwClearRxBuf
+
+			HwGetRTS
+			HwDetectCarry
+
+;add by mjb mp3-rec 2002.10.23
+			HwStartMp3Record
+			HwStopMp3Record
+			HwSetMp3RecVolume
+			HwChkMp3Record
+			HwGetMp3RecOffset
+			HwGetMp3RecordedLen
+			HwSetMp3RecAGC
+			HwGetMp3RecAGCSwitch
+
+			HwGetUserHookFilterTime
+			HwSetRecBack
+			HwGetUserIsRcvDtmfOnIdle
+			HwGetTxDtmfPara
+
+;add by wangjiang for Ver4.0 2003.5.20
+			HwSetSerialNo
+			HwGetBoardState
+			HwGetBargeInSens
+			HwGetIsBargeInDtrmTime
+			HwGetDeviceLocation
+			HwReInit812
+
+			HwSetDelayFilterSize
+			HwGetDelayFilterSize
+
+;added by xxh for 混合放音, 2003.6.24
+			HwLinkPlayToBus
+
+;add by wangjiang for 10楼设置总线连接音量 2003.7.23
+			HwGetSpeakVolume
+
+;add by ouyang for 增加判断远端挂机检测条件设置 2003.7.15
+			HwGetDisablePolarReverseFlag
+
+;added by ouyang for spy,2003.7.28
+			HwGetSpyFlag
+
+			LTM_Join
+			LTM_Exit
+			LTM_Connect
+			LTM_CheckOut
+
+			HwGetIsRcvDtmfOnIdle
+			HwGetIsDetectBIOnIdle
+
+			HwGetPeakBW
+
+;added by xxh for 10f, 2004.5.16
+			HwSetNoModuleChBusRec
+			HwGetNoModuleChBusRec
+
+;added by yxh for 16E1 Init, 2004.05.31
+			HwLinkResDsp
+
+;added by yxh for 深圳海力邦, 2004.11.15
+			HwGetToneAnalyzeAtRcvFskInfo
+
+;added by yxh for 2B+D, 2004.12.14
+			HwGetPBXType
+			HwSetDTRCMixerVolume
+			HwGetDTRCMixerVolume
+
+;added by xxh for FskEchoCancelDelay, 2005.1.10
+			HwSetFskEchoCancDelay
+			HwGetFskEchoCancDelay
+
+			HwGetPcmSs7SignalingTS
+
+;added by yxh for Siemens AC, 2005.07.15
+			HwGetPhoneType
+
+;added by xxh for SetListenVlmInConf, 2005.11.16
+			HwSetFlag
+;added by yxh for 051121-new-北京慧点-使用9052、9030芯片的卡增加读写EEPROM中固定8字节接口, 2005.12.06
+			HwRdWtEeprom
+;added by xxh for Support Shv, 2006.8.30
+			HwSetLinkToBus
+			HwLinkBusToG729
+			HwSetLinkToBus
+			HwGetPcmSs7CircuitMap
+
+;added by cxq for gsm, 2006.12.26
+			HwStartGsmRecord
+			HwStopGsmRecord
+			HwSetGsmRecVolume
+
+;added by mengjin for SHD-60B-CT/PCI/FJ,2007.8.14
+           HwGetCardType
+;		   HwSetG729RecMixer
+;added by helei,2006.10.13
+			HwStartTxIPDataToRtp
+			HwCloseIPChan
+			HwRegTxIPDataToRtp
+			HwOnRcvOutBandDtmf
+			HwRegRxIPDataFromRtp
+			HwStartRxIPDataFromRtp
+			HwRegCloseIPChanAck
+			HwShnMsgTx
+			HwShnMsgRx
+			HwShnQueryFreeBytes
+;Merged by netwolf
+			HwGetWhetherAllowingStateMachineTimeoutInSpyISDN
+			HwSetRecListen
+;+++start+++	added by wangfeng for DST-24B Release, 2009.06.09
+			HwRecRawData
+			HwStopRecRawData
+			HwSetRecRawCtrl0
+			HwSetRecRawCtrl1
+			HwStartRecBitFlow
+			HwStopRecBitFlow
+			HwOnRecRawData
+			HwOnRecBitFlow
+;+++ end +++	added by wangfeng for DST-24B Release, 2009.06.09
+
+;added by wangfeng for SC-3566, 2009.09.18
+			HwGetChannelSet
+			HwGetPcmMaxCh
+
+;+++start+++ added by netwolf for sc-4345
+			HwChange2DMA
+;+++ end +++ added by netwolf for sc-4345
+
+			HwGetIsAnalogToRec
+
+			HwDeviceIOCmd
+;+++start+++	added by wangfeng for os-414, 2011.09.01
+			HwSetVoxChSelect
+;+++ end +++	added by wangfeng for os-414, 2011.09.01
+			HwSetRecReadOffset
+;+++ start+++ added by xxh for SHF MN-162
+			HwSetChType
+			HwSetChState
+			HwTryReadRxBuf
+;+++ end+++ added by xxh for SHF MN-162
+
+;+++start+++	added by wangfeng for synIPR, 2011.06.29
+			HwIPRRecData
+			HwIPRGetRecVlm
+			HwIPRGetMixerType
+			HwIPRGetInBandDTMFChk
+;+++ end +++	added by wangfeng for synIPR, 2011.06.29
+
+;+++start+++	added by netowlf for SynIPR USBKey,2011.07.20
+			HwGetAuthChNum
+			HwUSBKeySerial
+;+++ end +++	added by netwolf for SynIPR USBKey,2011.07.20
+			HwGetAuthExpired
+;+++ end+++ added by xxh for SHF MN-162
+			HwSetChV8Speed

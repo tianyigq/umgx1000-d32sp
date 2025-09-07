@@ -1,0 +1,2 @@
+/home/tianyi/tianyi_SMG1/umgx1000-d32sp/umgx1000-d32sp/umgx1000-d32sp/d32sp.ko
+/home/tianyi/tianyi_SMG1/umgx1000-d32sp/umgx1000-d32sp/umgx1000-d32sp/my_drv/main.o /home/tianyi/tianyi_SMG1/umgx1000-d32sp/umgx1000-d32sp/umgx1000-d32sp/my_drv/aml_audio_hw_pcm2bt.o /home/tianyi/tianyi_SMG1/umgx1000-d32sp/umgx1000-d32sp/umgx1000-d32sp/my_drv/gpio.o /home/tianyi/tianyi_SMG1/umgx1000-d32sp/umgx1000-d32sp/umgx1000-d32sp/my_drv/audio_pcm.o /home/tianyi/tianyi_SMG1/umgx1000-d32sp/umgx1000-d32sp/umgx1000-d32sp/my_drv/fxs_ring.o

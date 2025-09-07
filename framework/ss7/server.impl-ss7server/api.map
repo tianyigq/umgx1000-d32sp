@@ -1,0 +1,17 @@
+{
+global:
+ DllMain;
+ OnLinkUnregistered;
+ CloseSs7Server;
+ GetClientInfo;
+ GetDpcLinkInfo;
+ GetLinkSetInfo;
+ GetMsuQueue;
+ GetServerInfo;
+ GetSs7ErrMsg;
+ GetSs7LinkInfo;
+ GwSwitch;
+ StartSs7Server;
+local:
+*;
+};

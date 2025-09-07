@@ -1,0 +1,29 @@
+$(OBJPATH)octvocsamples_string_utils.o: \
+ ../../common/source/octvocsamples_string_utils.c \
+ ../../common/include/octvocsamples_string_utils.h \
+ ../../../../software/build/../include/vocallo/cpp/octvc1_cpp_api.h \
+ ../../../../software/build/../include/vocallo/cpp/../../octdev_types.h \
+ ../../../../software/build/../include/vocallo/cpp/../octvc1_msg.h \
+ ../../../../software/build/../include/vocallo/cpp/../../octdev_types.h \
+ ../../../../software/build/../include/vocallo/cpp/../octvocnet_pkt.h \
+ ../../../../software/build/../include/vocallo/cpp/../../octpkt/octpkt_hdr.h \
+ ../../../../software/build/../include/vocallo/cpp/../../octpkt/../octdev_types.h \
+ ../../../../software/build/../include/vocallo/cpp/../octvc1_handle.h \
+ ../../../../software/build/../include/vocallo/cpp/../octvc1_handle.h \
+ ../../../../software/build/../include/vocallo/cpp/../octvc1_cursor.h \
+ ../../../../software/build/../include/vocallo/cpp/../octvc1_base.h \
+ ../../../../software/build/../include/vocallo/cpp/../../octdev_rc_base.h \
+ ../../../../software/build/../include/vocallo/cpp/../octvc1_vlan.h \
+ ../../../../software/build/../include/vocallo/cpp/../octvc1_ip.h \
+ ../../../../software/build/../include/vocallo/cpp/../octvc1_udp.h \
+ ../../../../software/build/../include/vocallo/cpp/../octvc1_mac.h \
+ ../../../../software/build/../include/vocallo/cpp/../octvc1_eth.h \
+ ../../../../software/build/../include/vocallo/cpp/../octvc1_fifo.h \
+ ../../../../software/build/../include/vocallo/cpp/../octvocnet_pkt.h \
+ ../../../../software/build/../include/vocallo/cpp/octvc1_cpp_id.h \
+ ../../../../software/build/../include/vocallo/cpp/../octvc1_base.h \
+ ../../../../software/build/../include/vocallo/cpp/octvc1_cpp_rc.h \
+ ../../../../software/build/../include/vocallo/cpp/../octvc1_generic_rc.h \
+ ../../../../software/build/../include/vocallo/octvc1_tone.h \
+ ../../../../software/build/../include/vocallo/../octdev_types.h \
+ ../../../../software/build/../include/vocallo/octvc1_handle.h

@@ -1,0 +1,8 @@
+LIBRARY         Shinitpci
+
+EXPORTS         
+	GetTotalPciBoard		@1
+	GetPciBoardModel		@2
+	GetPciBoardSerailNo=GetPciBoardSerialNo		@3
+    GetPciBoardSerialNo		@4
+	ReloadPciBoardInfo		@5

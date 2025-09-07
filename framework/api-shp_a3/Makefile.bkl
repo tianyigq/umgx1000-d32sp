@@ -1,0 +1,130 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<makefile>
+
+  <dll id="drivers.framework.api [shp_a3]" template="default">
+    <!-- Settings -->
+    <dllname>shp_a3</dllname>
+    <libname>shp_a3</libname>
+    <include>drivers/common</include>
+    <define>SHP_A3_TRACE</define>
+    <sys-lib>user32</sys-lib>
+    <sys-lib>ws2_32</sys-lib>
+    <sys-lib>advapi32</sys-lib>
+    <sys-lib>version</sys-lib>
+    <set var="source_path">drivers/framework/api-shp_a3/</set>
+    <ldflags>/def:$(source_path)shssm.def</ldflags>
+    <define>_CRT_SECURE_NO_WARNINGS</define>
+    <!-- Source -->
+    <!-- <headers>$(source_path)__resource.h</headers> -->
+    <!-- <sources>$(source_path)__pcm.cpp</sources> -->
+    <!-- <sources>$(source_path)__shssm.cpp</sources> -->
+    <!-- <sources>$(source_path)__ssmapi.cpp</sources> -->
+    <headers>drivers/common/mcmmn/mFIFO.h</headers>
+    <headers>$(source_path)api.map</headers>
+    <headers>$(source_path)comfax.h</headers>
+    <headers>$(source_path)conf.h</headers>
+    <headers>$(source_path)DigitalTelRec.h</headers>
+    <headers>$(source_path)DigitalTelRecFunc.h</headers>
+    <headers>$(source_path)DSTAnalyse.h</headers>
+    <headers>$(source_path)DSTAnalyseFunc.h</headers>
+    <headers>$(source_path)DSTRouter.h</headers>
+    <headers>$(source_path)em.h</headers>
+    <headers>$(source_path)event.h</headers>
+    <headers>$(source_path)fsk.h</headers>
+    <headers>$(source_path)fskfunc.h</headers>
+    <headers>$(source_path)Gsm.h</headers>
+    <headers>$(source_path)h323.h</headers>
+    <headers>$(source_path)hwdll.h</headers>
+    <headers>$(source_path)IbmRecognize.h</headers>
+    <headers>$(source_path)index.h</headers>
+    <headers>$(source_path)ip.h</headers>
+    <headers>$(source_path)IsdnCall.h</headers>
+    <headers>$(source_path)Isup.h</headers>
+    <headers>$(source_path)Isup_pack.h</headers>
+    <headers>$(source_path)Isup_pcm.h</headers>
+    <headers>$(source_path)Isup_Unpack.h</headers>
+    <headers>$(source_path)pcm.h</headers>
+    <headers>$(source_path)recch.h</headers>
+    <headers>$(source_path)recchfunc.h</headers>
+    <headers>$(source_path)resource.h</headers>
+    <headers>$(source_path)Scma3.h</headers>
+    <headers>$(source_path)shpa3api.h</headers>
+    <headers>$(source_path)shssm.h</headers>
+    <headers>$(source_path)SipAudioCodec.h</headers>
+    <headers>$(source_path)SipExport.h</headers>
+    <headers>$(source_path)SipInterface.h</headers>
+    <headers>$(source_path)SipLogical.h</headers>
+    <headers>$(source_path)SipMedia.h</headers>
+    <headers>$(source_path)SipObjects.h</headers>
+    <headers>$(source_path)Spy.h</headers>
+    <headers>$(source_path)spyCtrlConstDef.h</headers>
+    <headers>$(source_path)SpyDL_CtrlConstDef.h</headers>
+    <headers>$(source_path)SpyDL_ISDN.h</headers>
+    <headers>$(source_path)SpyDL_ISDNConstDef.h</headers>
+    <headers>$(source_path)SpyISDN.h</headers>
+    <headers>$(source_path)SpyISDNConstDef.h</headers>
+    <headers>$(source_path)ss1.h</headers>
+    <headers>$(source_path)ss1func.h</headers>
+    <headers>$(source_path)SS1Spy.h</headers>
+    <headers>$(source_path)SS1SpyFunc.h</headers>
+    <headers>$(source_path)Ss7Clnt.h</headers>
+    <headers>$(source_path)stbus.h</headers>
+    <headers>$(source_path)stbusfunc.h</headers>
+    <headers>$(source_path)TcapSccp.h</headers>
+    <headers>$(source_path)tcpclient.h</headers>
+    <headers>$(source_path)tiff.h</headers>
+    <headers>$(source_path)tup.h</headers>
+    <headers>$(source_path)userch.h</headers>
+    <headers>$(source_path)userchfunc.h</headers>
+    <sources>drivers/common/mcmmn/mFIFO.c</sources>
+    <sources>$(source_path)comfax.cpp</sources>
+    <sources>$(source_path)conf.cpp</sources>
+    <sources>$(source_path)DigitalTelRec.cpp</sources>
+    <sources>$(source_path)DSTAnalyse.cpp</sources>
+    <sources>$(source_path)DSTRouter.cpp</sources>
+    <sources>$(source_path)em.cpp</sources>
+    <sources>$(source_path)event.cpp</sources>
+    <sources>$(source_path)fsk.cpp</sources>
+    <sources>$(source_path)Gsm.cpp</sources>
+    <sources>$(source_path)h323.cpp</sources>
+    <sources>$(source_path)hwdll.cpp</sources>
+    <sources>$(source_path)IbmRecognize.cpp</sources>
+    <sources>$(source_path)index.cpp</sources>
+    <sources>$(source_path)ip.cpp</sources>
+    <sources>$(source_path)Isdn.cpp</sources>
+    <sources>$(source_path)IsdnCall.cpp</sources>
+    <sources>$(source_path)Isup.cpp</sources>
+    <sources>$(source_path)Isup_pack.cpp</sources>
+    <sources>$(source_path)Isup_pcm.cpp</sources>
+    <sources>$(source_path)Isup_Unpack.cpp</sources>
+    <sources>$(source_path)pcm.cpp</sources>
+    <sources>$(source_path)rcvfsk.cpp</sources>
+    <sources>$(source_path)recch.cpp</sources>
+    <sources>$(source_path)SCMServer.cpp</sources>
+    <sources>$(source_path)shssm.cpp</sources>
+    <sources>$(source_path)SipAudioCodec.cpp</sources>
+    <sources>$(source_path)SipExport.cpp</sources>
+    <sources>$(source_path)SipInterface.cpp</sources>
+    <sources>$(source_path)SipLogical.cpp</sources>
+    <sources>$(source_path)SipMedia.cpp</sources>
+    <sources>$(source_path)SipObjects.cpp</sources>
+    <sources>$(source_path)Spy.cpp</sources>
+    <sources>$(source_path)SpyDL_Analyse.cpp</sources>
+    <sources>$(source_path)SpyISDNAnalyseMsg.cpp</sources>
+    <sources>$(source_path)SpyIsup.cpp</sources>
+    <sources>$(source_path)SpyMtp2.cpp</sources>
+    <sources>$(source_path)SpyTup.cpp</sources>
+    <sources>$(source_path)ss1.cpp</sources>
+    <sources>$(source_path)SS1Spy.cpp</sources>
+    <sources>$(source_path)Ss7Client.cpp</sources>
+    <sources>$(source_path)ssmapi.cpp</sources>
+    <sources>$(source_path)stbus.cpp</sources>
+    <sources>$(source_path)TcapSccp.cpp</sources>
+    <sources>$(source_path)tiff.cpp</sources>
+    <sources>$(source_path)tup.cpp</sources>
+    <sources>$(source_path)userch.cpp</sources>
+    <sources>drivers/framework/ss7/server.impl-ss7server/MsuQueue.cpp</sources>
+  </dll>
+
+</makefile>

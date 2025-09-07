@@ -1,0 +1,10 @@
+TOPDIR = $(shell cd ../..; pwd)
+include $(TOPDIR)/rules.make-2060l
+DLLNAME := libShInitPci.so
+
+SRCS=$(wildcard *.cpp)
+OBJS=$(patsubst %.cpp,%.o,$(SRCS))
+
+OBJS += $(COMPATOBJ)
+
+include $(TOPDIR)/common.make-2060l

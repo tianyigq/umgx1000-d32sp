@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 10.00
+# Visual C++ Express 2008
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "audio_term_tap", "audio_term_tap.vcproj", "{790C182F-84D7-4A6F-B713-7CF5FB138E1B}"
+	ProjectSection(ProjectDependencies) = postProject
+		{DB185AF5-26F7-4DA9-AD96-21D35FB2F2DA} = {DB185AF5-26F7-4DA9-AD96-21D35FB2F2DA}
+		{95820305-CF61-4809-A8C5-4C501372E0F2} = {95820305-CF61-4809-A8C5-4C501372E0F2}
+		{F3C5E6AF-A63A-48B6-9D27-2D4591088484} = {F3C5E6AF-A63A-48B6-9D27-2D4591088484}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "octosal", "..\..\..\..\software\common\octosal\octosal.vcproj", "{95820305-CF61-4809-A8C5-4C501372E0F2}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "octtransapi_eth", "..\..\..\..\software\common\octtransapi\octtransapi_eth\octtransapi_eth.vcproj", "{F3C5E6AF-A63A-48B6-9D27-2D4591088484}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "octvc1pktapi", "..\..\..\..\software\octvc1pktapi\octvc1pktapi.vcproj", "{DB185AF5-26F7-4DA9-AD96-21D35FB2F2DA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{790C182F-84D7-4A6F-B713-7CF5FB138E1B}.Debug|Win32.ActiveCfg = Debug|Win32
+		{790C182F-84D7-4A6F-B713-7CF5FB138E1B}.Debug|Win32.Build.0 = Debug|Win32
+		{790C182F-84D7-4A6F-B713-7CF5FB138E1B}.Release|Win32.ActiveCfg = Release|Win32
+		{790C182F-84D7-4A6F-B713-7CF5FB138E1B}.Release|Win32.Build.0 = Release|Win32
+		{95820305-CF61-4809-A8C5-4C501372E0F2}.Debug|Win32.ActiveCfg = Debug|Win32
+		{95820305-CF61-4809-A8C5-4C501372E0F2}.Debug|Win32.Build.0 = Debug|Win32
+		{95820305-CF61-4809-A8C5-4C501372E0F2}.Release|Win32.ActiveCfg = Release|Win32
+		{95820305-CF61-4809-A8C5-4C501372E0F2}.Release|Win32.Build.0 = Release|Win32
+		{F3C5E6AF-A63A-48B6-9D27-2D4591088484}.Debug|Win32.ActiveCfg = Debug|Win32
+		{F3C5E6AF-A63A-48B6-9D27-2D4591088484}.Debug|Win32.Build.0 = Debug|Win32
+		{F3C5E6AF-A63A-48B6-9D27-2D4591088484}.Release|Win32.ActiveCfg = Release|Win32
+		{F3C5E6AF-A63A-48B6-9D27-2D4591088484}.Release|Win32.Build.0 = Release|Win32
+		{DB185AF5-26F7-4DA9-AD96-21D35FB2F2DA}.Debug|Win32.ActiveCfg = Debug|Win32
+		{DB185AF5-26F7-4DA9-AD96-21D35FB2F2DA}.Debug|Win32.Build.0 = Debug|Win32
+		{DB185AF5-26F7-4DA9-AD96-21D35FB2F2DA}.Release|Win32.ActiveCfg = Release|Win32
+		{DB185AF5-26F7-4DA9-AD96-21D35FB2F2DA}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

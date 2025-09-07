@@ -1,0 +1,79 @@
+LIBRARY         UserNo7
+SECTIONS		
+  .SsmData   READ WRITE SHARED
+
+EXPORTS         
+	ShgStart					@1
+	ShgClose					@2
+	ShgGetLastErrMsg			@3
+	ShgGetLastErrCode			@4
+	ShgGetMaxCh					@5
+	ShgGetChType				@6
+	ShgGetCallerId				@7
+	ShgClearCallerId			@8
+
+	ShgPickup					@9
+	ShgHangup					@10
+	ShgAutoDial					@11
+	ShgChkAutoDial				@12
+	ShgGetChState				@13
+
+	ShgSetPcmLinkStatus			@14
+	ShgGetMaxPcm				@15
+	ShgGetPcmLinkStatus			@16
+
+	ShgSearchIdleCallOutCh		@17
+	ShgAppendPhoNum				@18
+	ShgGetPendingReason			@19
+	ShgGetChStateKeepTime		@20
+	ShgGetPhoNumStr				@21
+	ShgGetPhoNumLen				@22
+	ShgEnableAutoSendKB			@23
+	ShgGetAutoSendKBFlag		@24
+	ShgSetKB					@25
+	ShgGetKB					@26
+	ShgSetTxCallerId			@27
+	ShgGetTxCallerId			@28
+
+	ShgPcmTsToCh				@29
+	ShgChToPcmTs				@30
+
+	ShgSendSs7Msu				@31
+	ShgGetSs7Msu				@32
+
+	ShgGetAutoDialFailureReason	@33
+	ShgGetBlockReason			@34
+
+	ShgBlockLocalCh				@35
+	ShgUnblockLocalCh			@36
+	ShgQueryLocalChBlockState	@37
+
+	ShgBlockLocalPCM			@38
+	ShgUnblockLocalPCM			@39
+	ShgQueryLocalPCMBlockState	@40
+
+	ShgBlockRemoteCh			@41
+	ShgUnblockRemoteCh			@42
+	ShgGetRemoteChBlockStatus	@43
+
+	ShgBlockRemotePCM			@44
+	ShgUnblockRemotePCM			@45
+	ShgGetRemotePCMBlockStatus	@46
+
+	ShgGetMtp3State				@47
+	ShgGetMtp3StateEx			@48
+
+	ShgGet1stPhoNumStr			@49
+	ShgGet1stPhoNumLen			@50
+
+	ShgGetLastErrMsgA			@51
+	ShgGetCallerIdA				@52
+	ShgGetPhoNumStrA			@53
+	ShgGet1stPhoNumStrA			@54
+	
+	ShgGetMtp2Status            @55
+	ShgIsHaveCpg				@56
+	ShgGetCpg					@57
+	ShgGetReleaseReason			@58
+	ShgGetIsupUPPara			@59
+	ShgSetTxOriginalCalleeId	@60

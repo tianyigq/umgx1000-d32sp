@@ -1,0 +1,10 @@
+TOPDIR = $(shell cd ../..; pwd)
+include $(TOPDIR)/rules.make-sbc60
+DLLNAME := libShInitPci.so
+
+SRCS=$(wildcard *.cpp)
+OBJS=$(patsubst %.cpp,%.o,$(SRCS))
+
+OBJS += $(COMPATOBJ)
+
+include $(TOPDIR)/common.make-sbc60

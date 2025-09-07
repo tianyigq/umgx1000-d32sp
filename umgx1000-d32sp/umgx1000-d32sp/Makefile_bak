@@ -1,0 +1,31 @@
+EXTRA_CFLAGS += -I$(INCDIR)/my_drv -I$(INCDIR)/switch
+
+obj-m :=pcm_test.o
+pcm_test-y += my_drv/main.o\
+		my_drv/aml_audio_hw_pcm2bt.o\
+		my_drv/gpio.o\
+		switch/802_1q.o\
+		switch/gtAdvVct.o switch/gtAdvVct_mad.o switch/gtAVB.o\
+		switch/gtBrgFdb.o switch/gtBrgStp.o switch/gtBrgStu.o switch/gtBrgVtu.o\
+		switch/gtBrgVlan.o switch/gtCCPVT.o switch/gtDebug.o switch/gtDrvConfig.o\
+		switch/gtDrvEvents.o switch/gtEvents.o switch/gtHiddenReg.o switch/gtHwCntl.o\
+		switch/gtMiiSmiIf.o switch/gtMisc.o switch/gtPage2Access.o switch/gtPCSCtrl.o\
+		switch/gtPhyCtrl.o switch/gtPhyCtrl_mad.o switch/gtPhyInt.o switch/gtPhyInt_mad.o\
+		switch/gtPIRL2.o switch/gtPIRL3.o switch/gtPIRL.o switch/gtPolicy.o\
+		switch/gtPortCtrl.o switch/gtPortLed.o switch/gtPortPav.o switch/gtPortPrioMap.o\
+		switch/gtPortRateCtrl.o switch/gtPortRmon.o switch/gtPortStat.o switch/gtPortStatus.o\
+		switch/gtPriTable.o switch/gtPTP.o switch/gtQosMap.o switch/gtRmuCntl.o\
+		switch/gtSem.o switch/gtSerdesCtrl.o switch/gtSysConfig.o switch/gtSysCtrl.o\
+		switch/gtSysStatus.o switch/gtTCAM.o switch/gtUtils.o switch/gtVct.o\
+		switch/gtVct_mad.o switch/gtVersion.o switch/gtWeight.o switch/platformDeps.o
+#KDIR :=/home/chifangle/S905/linux-nanopi-k2-stand-alone/
+KDIR :=/home/chifangle/S905X/git/linux/
+
+PWD := $(shell pwd)
+
+default:
+	$(MAKE) -C $(KDIR) M=$(PWD) INCDIR=$(PWD) modules 
+	@-cp pcm_test.ko /home/share/ 
+clean:	
+	@-rm -rf  .tmp_versions .*.cmd *.mod.* *.o  *.ko *.o tag* module* Module* 
+	@-rm /home/share/pcm_test.ko

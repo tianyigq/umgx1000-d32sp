@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<makefile>
+
+  <include file="ss7/Makefile.bkl"></include>
+  <include file="api-shp_a3/Makefile.bkl"></include>
+  <include file="api.ext-shinitpci/Makefile.bkl"></include>
+  <include file="adapter.pci_usb-shdpci_shdusb/Makefile.bkl"></include>
+
+</makefile>

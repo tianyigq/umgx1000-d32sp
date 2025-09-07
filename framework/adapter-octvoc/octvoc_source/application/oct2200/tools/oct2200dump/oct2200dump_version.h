@@ -1,0 +1,30 @@
+/*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*\
+
+File: OCT2200DUMP_VERSION.h
+
+
+\*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*/
+
+
+
+#ifndef __OCT2200DUMP_VERSION_H__
+#define __OCT2200DUMP_VERSION_H__
+
+
+
+#define cOCT2200DUMP_VERSION_MAJOR           1
+#define cOCT2200DUMP_VERSION_MINOR           0
+#define cOCT2200DUMP_VERSION_MAINTENANCE     4
+#define cOCT2200DUMP_VERSION_BUILD           0
+
+#define xOCT2200DUMP_STRINGIFY(s) cOCT2200DUMP_STRINGIFY(s)
+#define cOCT2200DUMP_STRINGIFY(x) #x
+
+#define cOCT2200DUMP_VERSION_STRING								\
+	xOCT2200DUMP_STRINGIFY(cOCT2200DUMP_VERSION_MAJOR)		"."		\
+	xOCT2200DUMP_STRINGIFY(cOCT2200DUMP_VERSION_MINOR)		"."		\
+	xOCT2200DUMP_STRINGIFY(cOCT2200DUMP_VERSION_MAINTENANCE) "."	\
+	xOCT2200DUMP_STRINGIFY(cOCT2200DUMP_VERSION_BUILD)
+
+
+#endif /* __OCT2200DUMP_VERSION_H__ */

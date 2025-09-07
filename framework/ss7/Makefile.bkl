@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<makefile>
+
+  <include file="server.config-ss7cfg/Makefile.bkl"></include>
+  <include file="server.impl-ss7server/Makefile.bkl"></include>
+  <include file="server-ss7monitor_ss7d/Makefile.bkl"></include>
+
+</makefile>

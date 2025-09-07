@@ -1,0 +1,185 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Octasic POD Embedded API - Porting and Adaptation Instructions</title>
+<LINK REL="stylesheet" TYPE="text/css" HREF="../../../doc/image/octdoc.css">
+</head>
+<body>
+    <div id="wrapper"><div id="dheader">
+      <div id="dlogo"><a href="http://www.octasic.com"><img src="../../../doc/image/logo_octasic.png" /></a></div>
+		<DIV ID="dtitle">
+
+			<div>&nbsp;</div>
+			<div class="htitle"><a name="top" id="top"></a>POD Embedded API - Porting and Adaptation</div>
+		  <div class="hversion"> </div>
+			<div class="hdate"> </div>
+
+		</DIV><div id="dproduct" class="l2224m">&nbsp;</div></div></div>
+	<div id="background"><div id="shadow"><div id="wrapper"><div id="container"><div class="dline"></div>
+	<div ID="dmain">
+	<div class="stdhdr">Overview</div>
+		<div class="dcontent">
+		  <p>This document provides the information you need  to know to build and port the Octasic POD Embedded API. </p>
+		  <h2>Table of Contents</h2>
+          <div class="rn">
+		  	<a href="#Porting">Porting the POD Embedded API to Your Environment</a><br />
+			<blockquote class="rn">
+            	<a href="#Directories">Directories</a><br />
+            	<a href="#Porting">Porting</a><br />
+                <blockquote class="rn">
+                    <a href="#Hardware">Hardware</a><br />
+                    <a href="#OS">Operating System</a><br />
+                    <a href="#Context">Context Structures</a><br />
+                </blockquote>
+            </blockquote>
+		  <a href="#BuildingTheApi">Building the Api</a><br />
+			<blockquote class="rn">
+            	<a href="#Files">Files</a><br />
+            	<a href="#Definitions">Preprocessor Definitions</a><br />
+            </blockquote>
+		  <a href="#SampleCode">Sample Code</a><br />
+		    </p>
+		  </div>
+		</div>
+		<div>&nbsp;</div>
+	    <div class="stdhdr"><a name="Porting" id="Porting"></a>Porting the POD Embedded API to Your Environment</div>
+		<div class="dcontent">
+		  <h2><a name="Directories" id="Directories"></a>Directories</h2>
+		  <p>The following directory structure and files are required to build the POD Embedded API.</p>
+		  <table width=100% border="0" cellspacing="1" cellpadding="0">
+            <tr>
+              <td width=40% class="dtable"><em>&lt;root&gt;/software/octpod/include</em></td>
+              <td width=60% class="dtable">POD Embedded API header file.</td>
+            </tr>
+            <tr>
+              <td class="dtable"><em>&lt;root&gt;/software/octpod/embedded</em></td>
+              <td class="dtable">POD Embedded API source code.</td>
+            </tr>
+            <tr>
+              <td class="dtable"><em>&lt;root&gt;/software/hwdeviceapi/gpio</em></td>
+              <td class="dtable"> Hardware-specific GPIO porting files and template.</td>
+            </tr>
+            <tr>
+              <td class="dtable"><em>&lt;root&gt;/software/hwdeviceapi/spi</em></td>
+              <td class="dtable"> Hardware-specific SPI porting files and template.</td>
+            </tr>
+            <tr>
+              <td class="dtable"><em>&lt;root&gt;/software/common/octosal/source/porting</em></td>
+              <td class="dtable">Operating System-specific porting files.</td>
+            </tr>
+          </table>
+		  <h2>&nbsp;</h2>
+		  <h2><a name="Porting" id="Porting"></a>Porting </h2>
+		  <p>The following system-specific adaptations are required to include  the POD Embedded API in your environment.</p>
+		<h3>Hardware</h3>
+		  <p>These directories contain porting code for specific components and include a template  subdirectory containing a C-file with function stubs.</p>
+		  <table width="100%" border="0" cellpadding="0" cellspacing="1">
+            <tr>
+              <td width="40%" class="dtable"><em>&lt;root&gt;/software/hwdeviceapi/gpio/porting</em></td>
+              <td width="60%" class="dtable">contains GPIO porting code for specific components.</td>
+            </tr>
+            <tr>
+              <td class="dtable"><em>&lt;root&gt;/software/hwdeviceapi/spi/porting</em></td>
+              <td class="dtable">contains SPI porting code for specific components.</td>
+            </tr>
+          </table>
+		  <ul>
+		    <li>Use the porting code and function stubs in these directories as a starting point  to adapt to any hardware component.</li>
+		    </ul>
+		<h3><a name="OS" id="OS"></a>Operating System</h3>
+		  <p><em>&lt;root&gt;/software/common/octosal/source/porting</em> contains commonly used  system functions.  </p>
+		  <ul>
+		    <li>Select the <em>time.c</em> file from the subdirectory associated to your operating system.
+		    </li>
+		    <li>If your  operating system is not listed, implement the <strong>OctOsalGetTimeMs() </strong>function as follows:</li>
+		    </ul>
+          <blockquote>
+			  <p class="cmdline">unsigned int  OctOsalGetTimeMs( tOCTOSAL_CONTEXT f_Context );</p>
+			  <p class="cmdline">&nbsp;</p>
+			  <table width=100% border="0" cellpadding="0" cellspacing="1">
+    	        <tr>
+	              <td width=10% class="dtable">Input</td>
+    	          <td width=90% class="dtable"><strong>f_Context</strong> - pointer  to the context structure that is required by your environment.</td>
+        	    </tr>
+            	<tr>
+	              <td class="dtable">Output</td>
+    	          <td class="dtable">the function returns a timer  value in millisecond.</td>
+        	    </tr>
+	          </table>
+              </blockquote>
+		<h3><a name="Context" id="Context"></a>Context Structures</h3>
+		  <p>The references to the context structures for the GPIO, SPI, and Operating System porting functions are provided to the POD Embedded API when calling <strong>OctPodApiSessOpen()</strong>.  </p>
+		  <p>Any of these references can be set to NULL if not required.</p>
+		</div>
+          
+        <div class="back-top"><a href="#top">Back to top</a> <img src="../../../doc/image/top_page.gif" width="7" height="8" alt=""></div>
+	    <div class="stdhdr"><a name="BuildingTheApi" id="BuildingTheApi"></a>Building the API</div>
+		<div class="dcontent">
+		  <p>This section  provides the steps to build the POD Embedded API.</p>
+		  <h2><a name="Files" id="Files"></a>Files</h2>
+		  <p>The POD Embedded  API can be built directly into your application or as a standalone  library.  </p>
+		  <table width=100% border="0" cellpadding="0" cellspacing="1">
+            <tr>
+              <td width=2% class="dtable">1.</td>
+              <td width=38% class="dtable"><em>&lt;root&gt;/software/octpod/embedded/source</em></td>
+              <td width=60% class="dtable"><em>octpodembeddedapi.c</em></td>
+            </tr>
+            <tr>
+              <td class="dtable">&nbsp;</td>
+              <td class="dtable">&nbsp;</td>
+              <td class="dtable"><em>octpodembeddedapi_session.c</em></td>
+            </tr>
+            <tr>
+              <td class="dtable">&nbsp;</td>
+              <td class="dtable">&nbsp;</td>
+              <td class="dtable"><em>octpodembeddedapi_sysbdi.c</em></td>
+            </tr>
+          </table>
+
+		  <ul>
+		    <li>Include the above files in both cases.</li>
+		    </ul>
+		  <p>2. <em>&lt;root&gt;/software/hwdeviceapi/gpio/porting</em></p>
+		  <ul>
+		    <li>Select the appropriate component, or  </li>
+		    <li>Adapt the stub functions for your  component in <em>template/template_gpio.c</em>.</li>
+		  </ul>
+		  <p>3. <em>&lt;root&gt;/software/hwdeviceapi/spi/porting</em><br />
+		  </p>
+		  <ul>
+		    <li>Select the appropriate component, or  </li>
+		    <li>Adapt the stub functions for your component in <em>template/template_spi.c</em>.</li>
+		  </ul>
+		  <p>4. <em>&lt;root&gt;/software/common/octosal/source/porting</em></p>
+		  <ul>
+		    <li>Include file <em>time.c</em> located in the  subdirectory associated to your operating system.  </li>
+		    <li>If your operating system is not listed, implement <strong>OctOsalGetTimeMs()</strong> <a href="#OS">as described above</a>. </li>
+		  </ul>
+
+		  <h2><a name="Definitions" id="Definitions"></a>Preprocessor Definitions</h2>
+		  <ul>
+		    <li>Define the  following preprocessor definition when building the POD Embedded API:<br />
+		      <span class="cmdline">cOCTPODAPI_EMBEDDED</span></li>
+		    </ul>
+		  <ul>
+		    <li>Whether the POD  Embedded API is included directly in your application or built as a library, the  source code that calls POD Embedded API functions and files that include  <em>octpodapi.h</em> must also be compiled with this preprocessor definition.</li>
+		    </ul>
+		  <p><strong>Note:</strong> cOCTPODAPI_CONTROL_HOST must  NOT be defined anywhere.</p>
+        <div class="back-top"><a href="#top">Back to top</a> <img src="../../../doc/image/top_page.gif" width="7" height="8" alt=""></div>
+	    <div class="stdhdr"><a name="SampleCode" id="SampleCode"></a>Sample Code</div>
+		<div class="dcontent">
+		  <p><em>&lt;root&gt;/application/sample/oct2200/octpod/embedded</em> contains a  sample program that initializes the POD Embedded API and   sends a command to perform an I/O read command. </p>
+		  <ul>
+		    <li>Use this sample as a starting point for your own code.</li>
+		    </ul>
+		  </div>
+
+        <div class="back-top"><a href="#top">Back to top</a> <img src="../../../doc/image/top_page.gif" width="7" height="8" alt=""></div>
+
+
+	</div></div>	
+	<div id="footer">&copy; Copyright Octasic Inc. All rights reserved.</div>
+	</div></div></div></div>
+</body>
+</html>

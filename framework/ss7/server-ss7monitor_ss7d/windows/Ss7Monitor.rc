@@ -1,0 +1,596 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Chinese (P.R.C.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)
+#ifdef _WIN32
+LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_SIMPLIFIED
+#pragma code_page(936)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 4, 2\r\n"
+    "#pragma code_page(936)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\Ss7Monitor.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""l.chs\\afxres.rc""          // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON    DISCARDABLE     "res\\Ss7Monitor.ico"
+IDI_ICON_MTP3OK         ICON    DISCARDABLE     "res\\MTP3Ok.ico"
+IDI_ICON_MTP3S0         ICON    DISCARDABLE     "res\\Mtp3S0.ico"
+IDI_ICON_MTP3S1         ICON    DISCARDABLE     "res\\Mtp3S1.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOG DISCARDABLE  0, 0, 248, 107
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "关于 Ss7Monitor"
+FONT 9, "宋体"
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,11,17,20,20
+    LTEXT           "",IDC_STATIC_SS7A4,45,59,192,8
+    DEFPUSHBUTTON   "确定",IDOK,96,78,50,14,WS_GROUP
+    LTEXT           "",IDC_STATIC_SS7A3,45,39,108,8
+    LTEXT           "ShCti驱动程序No.7信令服务器1.2 版",IDC_STATIC_SS7A2,45,
+                    17,161,8,SS_NOPREFIX
+END
+
+IDD_SS7MONITOR_DIALOG DIALOGEX 0, 0, 529, 398
+STYLE DS_MODALFRAME | DS_3DLOOK | WS_MINIMIZEBOX | WS_POPUP | WS_VISIBLE | 
+    WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "ShCti-No.7信令服务器"
+FONT 9, "宋体", 0, 0, 0x1
+BEGIN
+    CONTROL         "List1",IDC_TRUNKSTATE,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,7,159,515,53
+    PUSHBUTTON      "关闭",IDOK,444,347,78,14
+    CONTROL         "List1",IDC_RCV_MSU_LIST,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,7,7,250,152
+    CONTROL         "List1",IDC_TX_MSU_LIST,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,272,7,250,152
+    CONTROL         "List1",IDC_MTP2_STATUS,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,373,213,149,62
+    CONTROL         "自动翻译消息",IDC_CHECK_AutoTranslate,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,338,338,99,10
+    CONTROL         "List1",IDC_LIST_LOG,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,7,280,326,83
+    CONTROL         "显示SNM消息",IDC_CHECK_ShowSNM,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,338,326,98,10
+    CONTROL         "显示SNT消息",IDC_CHECK_ShowSNT,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,338,314,97,10
+    CONTROL         "List1",IDC_LIST_CLIENT,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,7,213,138,62
+    LTEXT           "服务器IP:",IDC_STATIC_SS7M2,339,277,48,8
+    LTEXT           "xxx",IDC_STATIC_SERVERIP,390,277,62,8
+    CONTROL         "显示发到对端消息",IDC_CHECK_EnDisplayL32Msu,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,338,289,98,10
+    CONTROL         "显示接收对端消息",IDC_CHECK_EnDisplayL23Msu,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,338,302,133,10
+    PUSHBUTTON      "网关切换",IDC_BUTTON_GwSwitch,443,323,79,14
+    CONTROL         "List1",IDC_DPCLIST,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,145,213,220,62
+    CONTROL         "显示的消息写入文件",IDC_CHECK_WriteToFile,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,338,351,99,10
+    CONTROL         "显示DPC和OPC",IDC_CHECK_SHOW_DPCOPC,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,435,289,87,10
+    PUSHBUTTON      "注册系统服务",IDC_Registration_System,336,371,82,14
+    PUSHBUTTON      "注销系统服务",IDC_Cancellation_Service,441,371,81,14
+END
+
+
+#ifndef _MAC
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+#include "../../../api-shp_a3/Shssm.rc2"
+
+#endif    // !_MAC
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 241
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 100
+    END
+
+    IDD_SS7MONITOR_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 522
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 391
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_SS7SERVER_MENU MENU DISCARDABLE 
+BEGIN
+    POPUP "SS7SERVER"
+    BEGIN
+        MENUITEM "关闭服务器(&Q)",              ID_SS7SERVER_QUIT
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_ABOUTBOX            "关于 Ss7Monitor(&A)..."
+    IDS_FailToCLF           "创建存放日志文件的文件夹失败"
+    IDS_Server_InitFail     "SS7服务器初始化失败:找不到配置文件%s"
+    IDS_Alarm               "警告"
+    IDS_Other_CPCNWNITSC    "关闭本No.7信令服务程序将导致其他客户端程序不能正常运行！真的要关闭？"
+    IDS_Linkset             "链路组"
+    IDS_Linkset_State       "链路组状态"
+    IDS_Link_PP             "链路@物理位置"
+    IDS_NetWork             "网络"
+    IDS_Sync                "同步"
+    IDS_Link_State          "链路状态"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_State_Time          "保持时间"
+    IDS_Positioning         "定位"
+    IDS_Send_MSU            "发送MSU"
+    IDS_Receive_MSU         "接收MSU"
+    IDS_Switchover_MSU      "倒换MSU"
+    IDS_Connected           "连接"
+    IDS_ClientID            "客户"
+    IDS_Address             "IP地址"
+    IDS_Disconnected        "断开"
+    IDS_MTP3_MT_MFRE        "MTP3监视终端:从对端接收到的MSU"
+    IDS_MTP3_MT_MSTRE       "MTP3监视终端:向对端发送的MSU"
+    IDS_DPC_Code            "DPC编码"
+    IDS_DPC_State           "DPC状态"
+    IDS_DPC_RT              "DPC路由(链路组)表"
+    IDS_Fail_TULF           "更新日志文件失败，MSU消息将不会被写入日志文件"
+    IDS_ASync               "失步"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_Init_MTP2           "启动MTP2"
+    IDS_Init_MPT2U          "紧急启动MTP2"
+    IDS_Terminate_MTP2      "停止MTP2"
+    IDS_Canel_PF            "取消处理机故障"
+    IDS_Mark_PF             "标志处理机故障"
+    IDS_Start_NSOF          "开始正常倒换FSN=%d"
+    IDS_Terminate_NS        "结束正常倒换"
+    IDS_Start_US            "开始紧急倒换"
+    IDS_Terminate_US        "结束紧急倒换"
+    IDS_MTP3_SCOM           "%s %s: MTP3向 %d# 信令链路发布命令=\\""%s\\"""
+    IDS_Service_I           "业务中断"
+    IDS_Initial_P           "初始定位"
+    IDS_Positioining_Rdy    "定位/Rdy"
+    IDS_Positioning1        "定位/..."
+    IDS_Service_Open        "业务开通"
+    IDS_Processor_Failure   "处理机故障"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_Init_NetWork        "%s %s:请检查%d# 客户端是否启动,客户端服务器IP地址是否设置正确"
+    IDS_Judge_Signaling_Mode 
+                            "%s %s:链路组%3d# IP[%d]:PCM[%d] 可能未设置信令时隙，请检查!"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_Route_TDPC          "%s %s: 到DPC[%hu]的路由"
+    IDS_Available           "可用"
+    IDS_Unavailable         "不可用"
+    IDS_Client_ICTS         "%s %s: %d# 客户端连接到服务器!"
+    IDS_Signaling_LICTS     "%s %s: %d# 信令链路连接到服务器!"
+    IDS_Signaling_LIDFS     "%s %s: %d# 信令链路断开到服务器的连接!"
+    IDS_Error_TFTSM         "%s %s: 警告:TUP建立映射 \\""DPC[%hu]:CicPcm[%hu] <==> LocalPcm[%hu]@IP[%hu]\\"" 失败"
+    IDS_Error_IFTSM         "%s %s: 警告:ISUP建立映射 \\""DPC[%hu]:CicPcm[%hu] <==> LocalPcm[%hu]@IP[%hu]\\"" 失败"
+    IDS_Error_TMWRIROD      "%s %s: 错误:在DPC[%hu]上收到未指定路由TUP消息! PCM:TS=%d:%d"
+    IDS_Error_ECCINCITS     "%s %s: 错误:查询主控的电路未在服务器中配置! IpID=%d,PCM=%d,TS=%d"
+    IDS_Stream_CATOOCAP     "%s %s: 流控:禁止 %d# 客户端任何发送操作!"
+    IDS_Stream_CACFATO      "%s %s: 流控:允许 %d# 客户端任何发送操作!"
+    IDS_Resume              "恢复"
+    IDS_Pause               "暂停"
+    IDS_Stream_CCISLTD      "%s %s: 流控:%s客户端IP[%d]向DPC[%hu]发送L4MSU"
+    IDS_Error_MIROUSL       "%s %s: 错误:在未定义信令链路(IP[%hu]:%hu#)上收到消息"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_Stream_CProhibitSLMTSL "%s %s: 流控:禁止 %d# 信令链路MTP2发送L2-MSU!"
+    IDS_Stream_CPermitSLMTSL "%s %s: 流控:允许 %d# 信令链路MTP2发送L2-MSU!"
+    IDS_Stream_CCRSTStopSLTLL 
+                            "%s %s: 流控:%d# 客户端请求服务器停止向本机%d#链路发送L2-MSU!"
+    IDS_Stream_CCRSTStartSLTLL 
+                            "%s %s: 流控:%d# 客户端请求服务器开启向本机%d#链路发送L2-MSU!"
+    IDS_Error_NATSLTMSOLLRFRS 
+                            "%s %s: 错误:%d# 链路发送的信号链路测试消息(SLTM)对端交换机没有应答!"
+    IDS_Information_NATSLTMSOLLRFRS 
+                            "%s %s: 信息:%d# 链路发送的信号链路测试消息(SLTM)应答正常!"
+    IDS_Cat_MC              " CAT=%02x MP=%04x 被叫="
+    IDS_CallerID            " 主叫=%02x,"
+    IDS_OrigianlCalledID    " 原被叫=%02x,"
+    IDS_Range               " 范围=%02x"
+    IDS_State               " 状态="
+    IDS_CalledID            " 被叫号码=%02x %02x, "
+    IDS_Subsequent_N        "后续号码="
+    IDS_Range_CSI           " 范围=%02x, 电路状态指示="
+    IDS_Range_State         " 范围=%02x, 状态="
+    IDS_Inhibit_Type        " 阻断类型=%02x"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_Run_Log             "运行日志"
+    IDS_SS7_Server          "No.7信令服务器"
+    IDS_Fail_TSG            "网关切换失败!"
+    IDS_Fail_TULFMINWTLF    "更新日志文件失败，MSU消息将不会被写入日志文件"
+    IDS_Prompt              "提示"
+    IDS_Fail_StartSS7_1     "启动No.7信令服务器失败: 无法加载信令处理模块\\""%s\\""!"
+    IDS_Fail_StartSS7_2     "启动No.7信令服务器失败: \\""StartSs7Server()\\"" not found! DLL=%s!"
+    IDS_Fail_StartSS7_3     "启动No.7信令服务器失败: \\""CloseSs7Server()\\"" not found! DLL=%s!"
+    IDS_Fail_StartSS7_4     "启动No.7信令服务器失败: \\""GetServerInfo()\\"" not found! DLL=%s!"
+    IDS_Fail_StartSS7_5     "启动No.7信令服务器失败: \\""GetClientInfo()\\"" not found! DLL=%s!"
+    IDS_Fail_StartSS7_6     "启动No.7信令服务器失败: \\""GetSs7LinkInfo()\\"" not found! DLL=%s!"
+    IDS_Fail_StartSS7_7     "启动No.7信令服务器失败: \\""GetLinkSetInfo()\\"" not found! DLL=%s!"
+    IDS_Fail_StartSS7_8     "启动No.7信令服务器失败: \\""GetDpcLinkInfo()\\"" not found! DLL=%s!"
+    IDS_Fail_StartSS7_9     "启动No.7信令服务器失败: \\""GetSs7ErrMsg()\\"" not found! DLL=%s!"
+    IDS_Fail_StartSS7_10    "启动No.7信令服务器失败: \\""GetMsuQueue()\\"" not found! DLL=%s!"
+    IDS_Fail_StartSS7_11    "启动No.7信令服务器失败: \\""GwSwitch()\\"" not found! DLL=%s!"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_Cause_Indicator     " 原因指示码:"
+    IDS_CallerIDEx          " 主叫号码=%02x %02x, "
+    IDS_STRING_DISCLIENT    "%s %s: %d# 客户端断开到服务器的连接!"
+END
+
+#endif    // Chinese (P.R.C.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_SS7MONITOR_DIALOG DIALOGEX 0, 0, 536, 402
+STYLE DS_MODALFRAME | DS_3DLOOK | WS_MINIMIZEBOX | WS_POPUP | WS_VISIBLE | 
+    WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "ShCti-No.7 signaling server"
+FONT 8, "Arial", 0, 0, 0x1
+BEGIN
+    CONTROL         "List1",IDC_TRUNKSTATE,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,7,159,522,53
+    PUSHBUTTON      "Close",IDOK,451,354,78,14
+    CONTROL         "List1",IDC_RCV_MSU_LIST,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,7,7,250,152
+    CONTROL         "List1",IDC_TX_MSU_LIST,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,279,7,250,152
+    CONTROL         "List1",IDC_MTP2_STATUS,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,380,213,149,62
+    CONTROL         "Auto translate",IDC_CHECK_AutoTranslate,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,338,338,99,10
+    CONTROL         "List1",IDC_LIST_LOG,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,7,280,326,83
+    CONTROL         "Display SNM message",IDC_CHECK_ShowSNM,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,338,326,98,10
+    CONTROL         "Display SNT message",IDC_CHECK_ShowSNT,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,338,314,97,10
+    CONTROL         "List1",IDC_LIST_CLIENT,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,7,213,138,62
+    LTEXT           "Server IP:",IDC_STATIC_SS7M2,339,277,48,8
+    LTEXT           "xxx",IDC_STATIC_SERVERIP,390,277,62,8
+    CONTROL         "Display sent message",IDC_CHECK_EnDisplayL32Msu,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,338,289,92,10
+    CONTROL         "Display received message",IDC_CHECK_EnDisplayL23Msu,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,338,302,102,10
+    PUSHBUTTON      "Switch Gateway",IDC_BUTTON_GwSwitch,450,334,79,14
+    CONTROL         "List1",IDC_DPCLIST,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,145,213,220,62
+    CONTROL         "Write-to-file",IDC_CHECK_WriteToFile,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,338,351,99,10
+    CONTROL         "Display DPC and OPC",IDC_CHECK_SHOW_DPCOPC,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,442,289,87,10
+    PUSHBUTTON      "Register System Services",IDC_Registration_System,324,
+                    371,92,14
+    PUSHBUTTON      "Cancellation of System Services",
+                    IDC_Cancellation_Service,421,371,108,14
+END
+
+IDD_ABOUTBOX DIALOG DISCARDABLE  0, 0, 248, 107
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "About Ss7Monitor"
+FONT 8, "Arial"
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,11,17,20,20
+    LTEXT           "",IDC_STATIC_SS7A4,45,59,189,8
+    DEFPUSHBUTTON   "OK",IDOK,96,78,50,14,WS_GROUP
+    LTEXT           "",IDC_STATIC_SS7A3,45,39,108,8
+    LTEXT           "ShCti - No.7 Signaling server, ver1.2",IDC_STATIC_SS7A2,
+                    45,17,161,8,SS_NOPREFIX
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_SS7MONITOR_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 529
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 395
+    END
+
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 241
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 100
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_ABOUTBOX            "About Ss7Monitor(&A)..."
+    IDS_FailToCLF           "Fail to create log folder"
+    IDS_Server_InitFail     "SS7 server initialization: fail to find configuration file %s"
+    IDS_Alarm               "Alarm"
+    IDS_Other_CPCNWNITSC    "Other client programs can not work normally if this SS7 server is closed! are you sure to close it ?"
+    IDS_Linkset             "Linkset"
+    IDS_Linkset_State       "Linkset state"
+    IDS_Link_PP             "Link@physical position"
+    IDS_NetWork             "Network"
+    IDS_Sync                "Sync"
+    IDS_Link_State          "Link state"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_State_Time          "State time"
+    IDS_Positioning         "Positioning"
+    IDS_Send_MSU            "Send MSU"
+    IDS_Receive_MSU         "Receive MSU"
+    IDS_Switchover_MSU      "Switchover MSU"
+    IDS_Connected           "Connected"
+    IDS_ClientID            "ClientId"
+    IDS_Address             "IP address"
+    IDS_Disconnected        "Disconnected"
+    IDS_MTP3_MT_MFRE        "MTP3 monitoring terminator: MSU from remote end"
+    IDS_MTP3_MT_MSTRE       "MTP3 monitoring terminator: MSU sent to remote end"
+    IDS_DPC_Code            "DPC code"
+    IDS_DPC_State           "DPC state"
+    IDS_DPC_RT              "DPC route table"
+    IDS_Fail_TULF           "Fail to update log file, MSU message are not written to log file. "
+    IDS_ASync               "ASync"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_Init_MTP2           "Initiate MTP2"
+    IDS_Init_MPT2U          "Initiate MTP2 urgently"
+    IDS_Terminate_MTP2      "Terminate MTP2"
+    IDS_Canel_PF            "Canel processor failure"
+    IDS_Mark_PF             "Mark processor fialure"
+    IDS_Start_NSOF          "Start normal switchover of FSN=%d"
+    IDS_Terminate_NS        "Terminate normal switchover"
+    IDS_Start_US            "Start urgent switchover"
+    IDS_Terminate_US        "Terminate urgent switchover"
+    IDS_MTP3_SCOM           "%s %s: MTP3 send signaling link release command to  %d# =\\""%s\\"""
+    IDS_Service_I           "Service interrupt"
+    IDS_Initial_P           "Initial positioning"
+    IDS_Positioining_Rdy    "Positioning/Rdy"
+    IDS_Positioning1        "Positioning/..."
+    IDS_Service_Open        "Service open"
+    IDS_Processor_Failure   "Processor failure"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_Init_NetWork        "%s %s: Please check whether %d# client start, the client server IP address is set correctly!"
+    IDS_Judge_Signaling_Mode 
+                            "%s %s:Linkset %3d# IP[%d]:PCM[%d] may not set the signaling time slot!"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_Route_TDPC          "%s %s: route to DPC[%hu]"
+    IDS_Available           "Available"
+    IDS_Unavailable         "Unavailable"
+    IDS_Client_ICTS         "%s %s: %d# client is connected to server!"
+    IDS_Signaling_LICTS     "%s %s: %d# signaling link is connected to server !"
+    IDS_Signaling_LIDFS     "%s %s: %d# signaling link is disconnected from server !"
+    IDS_Error_TFTSM         "%s %s: Error:TUP fail to set mapping  \\""DPC[%hu]:CicPcm[%hu] <==> LocalPcm[%hu]@IP[%hu]\\"" "
+    IDS_Error_IFTSM         "%s %s: Error:ISUP fail to set mapping \\""DPC[%hu]:CicPcm[%hu] <==> LocalPcm[%hu]@IP[%hu]\\"" "
+    IDS_Error_TMWRIROD      "%s %s: Error:TUP message without route information received on DPC[%hu]! PCM:TS=%d:%d"
+    IDS_Error_ECCINCITS     "%s %s: Error: Error:controlling circuit is not configured in the server! IpID=%d,PCM=%d,TS=%d"
+    IDS_Stream_CATOOCAP     "%s %s: stream control:all transmission operations on  %d# client are prohibited!"
+    IDS_Stream_CACFATO      "%s %s: stream control:allow %d# client for all transmission operations!"
+    IDS_Resume              "Resume"
+    IDS_Pause               "Pause"
+    IDS_Stream_CCISLTD      "%s %s: stream control:%sclient IP[%d] send L4MSU to DPC[%hu]"
+    IDS_Error_MIROUSL       "%s %s: Error:message is received on undefined signaling link (IP[%hu]:%hu#)"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_Stream_CProhibitSLMTSL 
+                            "%s %s: stream control:prohibit  %d# signaling link MTP2 to send L2-MSU!"
+    IDS_Stream_CPermitSLMTSL 
+                            "%s %s: stream control:permit  %d# signaling link MTP2 to send L2-MSU!"
+    IDS_Stream_CCRSTStopSLTLL 
+                            "%s %s: stream control:%d# client request server to stop sending L2-MSU! to local %d# link!"
+    IDS_Stream_CCRSTStartSLTLL 
+                            "%s %s: stream control:%d# client request server to start sending L2-MSU! to local %d# link!"
+    IDS_Error_NATSLTMSOLLRFRS 
+                            "%s %s: Error:No ACK to signal link test message(SLTM) sent on local %d# link  returned from remote switch !"
+    IDS_Information_NATSLTMSOLLRFRS 
+                            "%s %s: Information:Normal ACK to signal link test message(SLTM) sent on local %d# link returned from remote switch !"
+    IDS_Cat_MC              " CAT=%02x MP=%04x CalledId="
+    IDS_CallerID            " CallerId=%02x,"
+    IDS_OrigianlCalledID    " OrigianlCalledID=%02x,"
+    IDS_Range               " Range=%02x"
+    IDS_State               " State="
+    IDS_CalledID            " CalledId=%02x %02x, "
+    IDS_Subsequent_N        "Subsequent number="
+    IDS_Range_CSI           " Range=%02x, circuit state indicator="
+    IDS_Range_State         " Range=%02x, state="
+    IDS_Inhibit_Type        " Inhibit type=%02x"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_Run_Log             "Run log"
+    IDS_SS7_Server          "SS7 server"
+    IDS_Fail_TSG            "Fail to swtich gateway!"
+    IDS_Fail_TULFMINWTLF    "Fail to update log file: MSU message is not written to log file. "
+    IDS_Prompt              "Prompt"
+    IDS_Fail_StartSS7_1     "Fail to start SS7 server: load of signaling processing module is unsuccessful\\""%s\\""!"
+    IDS_Fail_StartSS7_2     "Fail to start SS7 server: \\""StartSs7Server()\\"" not found! DLL=%s!"
+    IDS_Fail_StartSS7_3     "Fail to start SS7 server: \\""CloseSs7Server()\\"" not found! DLL=%s!"
+    IDS_Fail_StartSS7_4     "Fail to start SS7 server: \\""GetServerInfo()\\"" not found! DLL=%s!"
+    IDS_Fail_StartSS7_5     "Fail to start SS7 server: \\""GetClientInfo()\\"" not found! DLL=%s!"
+    IDS_Fail_StartSS7_6     "Fail to start SS7 server: \\""GetSs7LinkInfo()\\"" not found! DLL=%s!"
+    IDS_Fail_StartSS7_7     "Fail to start SS7 server: \\""GetLinkSetInfo()\\"" not found! DLL=%s!"
+    IDS_Fail_StartSS7_8     "Fail to start SS7 server: \\""GetDpcLinkInfo()\\"" not found! DLL=%s!"
+    IDS_Fail_StartSS7_9     "fail to start SS7 server: \\""GetSs7ErrMsg()\\"" not found! DLL=%s!"
+    IDS_Fail_StartSS7_10    "Fail to start SS7 server: \\""GetMsuQueue()\\"" not found! DLL=%s!"
+    IDS_Fail_StartSS7_11    "Fail to start SS7 server: \\""GwSwitch()\\"" not found! DLL=%s!"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_Cause_Indicator     " Cause indicator:"
+    IDS_CallerIDEx          " CallerId=%02x %02x, "
+    IDS_STRING_DISCLIENT    "%s %s: %d# Client Disconnect from Server!"
+END
+
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)
+#ifdef _WIN32
+LANGUAGE 4, 2
+#pragma code_page(936)
+#endif //_WIN32
+#include "res\Ss7Monitor.rc2"  // non-Microsoft Visual C++ edited resources
+#include "l.chs\afxres.rc"          // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<makefile>
+
+  <dll id="drivers.framework.adapter.pci [shdpci]" template="default">
+    <!-- Settings -->
+    <dllname>shdpci</dllname>
+    <libname>shdpci</libname>
+    <include>drivers/common</include>
+    <sys-lib>user32</sys-lib>
+    <set var="source_path">drivers/framework/adapter.pci_usb-shdpci_shdusb/</set>
+    <ldflags>/def:$(source_path)HwDll.DEF</ldflags>
+    <define>_CRT_SECURE_NO_WARNINGS</define>
+    <!-- Source -->
+    <headers>drivers/common/mcmmn/mDST.h</headers>
+    <headers>drivers/common/mcmmn/mFIFO.h</headers>
+    <headers>drivers/common/mcmmn/mSTCT.h</headers>
+    <headers>$(source_path)HwDLL.h</headers>
+    <sources>drivers/common/mcmmn/mDST.c</sources>
+    <sources>drivers/common/mcmmn/mFIFO.c</sources>
+    <sources>$(source_path)HwDLL.c</sources>
+  </dll>
+  <dll id="drivers.framework.adapter.usb [shdusb]" template="default">
+    <!-- Settings -->
+    <dllname>shdusb</dllname>
+    <libname>shdusb</libname>
+    <include>drivers/common</include>
+    <sys-lib>user32</sys-lib>
+    <define>USB</define>
+    <set var="source_path">drivers/framework/adapter.pci_usb-shdpci_shdusb/</set>
+    <ldflags>/def:$(source_path)HwDll.DEF</ldflags>
+    <define>_CRT_SECURE_NO_WARNINGS</define>
+    <!-- Source -->
+    <headers>drivers/common/mcmmn/mDST.h</headers>
+    <headers>drivers/common/mcmmn/mFIFO.h</headers>
+    <headers>drivers/common/mcmmn/mSTCT.h</headers>
+    <headers>$(source_path)HwDLL.h</headers>
+    <sources>drivers/common/mcmmn/mDST.c</sources>
+    <sources>drivers/common/mcmmn/mFIFO.c</sources>
+    <sources>$(source_path)HwDLL.c</sources>
+  </dll>
+
+</makefile>

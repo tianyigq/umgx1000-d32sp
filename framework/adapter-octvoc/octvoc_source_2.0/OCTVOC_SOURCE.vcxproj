@@ -1,0 +1,381 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Template|Win32">
+      <Configuration>Template</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <SccProjectName />
+    <SccLocalPath />
+    <ProjectGuid>{B0997E80-241D-4495-8E35-F9EAB921B16A}</ProjectGuid>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Template|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v120</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v120</PlatformToolset>
+    <UseOfMfc>false</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v120</PlatformToolset>
+    <UseOfMfc>false</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Template|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.Cpp.UpgradeFromVC60.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.Cpp.UpgradeFromVC60.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>.\OCTVOC_SOURCE___Win32_Debug\</OutDir>
+    <IntDir>.\OCTVOC_SOURCE___Win32_Debug\</IntDir>
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>.\Release\</OutDir>
+    <IntDir>.\Release\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
+      <FunctionLevelLinking>false</FunctionLevelLinking>
+      <Optimization>Disabled</Optimization>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <WarningLevel>Level3</WarningLevel>
+      <MinimalRebuild>true</MinimalRebuild>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AssemblerListingLocation>.\OCTVOC_SOURCE___Win32_Debug\</AssemblerListingLocation>
+      <PrecompiledHeaderOutputFile>.\OCTVOC_SOURCE___Win32_Debug\OCTVOC_SOURCE.pch</PrecompiledHeaderOutputFile>
+      <ObjectFileName>.\OCTVOC_SOURCE___Win32_Debug\</ObjectFileName>
+      <ProgramDataBaseFileName>.\OCTVOC_SOURCE___Win32_Debug\</ProgramDataBaseFileName>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+    </ClCompile>
+    <Midl>
+      <TypeLibraryName>.\OCTVOC_SOURCE___Win32_Debug\OCTVOC_SOURCE.tlb</TypeLibraryName>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0804</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ResourceCompile>
+    <Bscmake>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>.\OCTVOC_SOURCE___Win32_Debug\OCTVOC_SOURCE.bsc</OutputFile>
+    </Bscmake>
+    <Link>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Console</SubSystem>
+      <OutputFile>.\OCTVOC_SOURCE___Win32_Debug\OCTVOC_SOURCE.exe</OutputFile>
+      <AdditionalDependencies>odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
+      <StringPooling>true</StringPooling>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <Optimization>MaxSpeed</Optimization>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AssemblerListingLocation>.\Release\</AssemblerListingLocation>
+      <PrecompiledHeaderOutputFile>.\Release\OCTVOC_SOURCE.pch</PrecompiledHeaderOutputFile>
+      <ObjectFileName>.\Release\</ObjectFileName>
+      <ProgramDataBaseFileName>.\Release\</ProgramDataBaseFileName>
+    </ClCompile>
+    <Midl>
+      <TypeLibraryName>.\Release\OCTVOC_SOURCE.tlb</TypeLibraryName>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0804</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ResourceCompile>
+    <Bscmake>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>.\Release\OCTVOC_SOURCE.bsc</OutputFile>
+    </Bscmake>
+    <Link>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <SubSystem>Console</SubSystem>
+      <OutputFile>.\Release\OCTVOC_SOURCE.exe</OutputFile>
+      <AdditionalDependencies>odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="octvoc.c" />
+    <ClCompile Include="software\common\octosal\source\porting\FreeRTOS\time.c" />
+    <ClCompile Include="software\common\octosal\source\porting\linux\mutex.c" />
+    <ClCompile Include="software\common\octosal\source\porting\linux\time.c" />
+    <ClCompile Include="software\common\octosal\source\porting\win32\mutex.c" />
+    <ClCompile Include="software\common\octosal\source\porting\win32\time.c" />
+    <ClCompile Include="software\common\octrs232api\source\io_porting.c" />
+    <ClCompile Include="software\common\octrs232api\source\io_porting_win32.c" />
+    <ClCompile Include="software\common\octrs232api\source\rs232.c" />
+    <ClCompile Include="software\common\octtransapi\octtransapi_eth\source\porting\linux\transport.c" />
+    <ClCompile Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\transport.c" />
+    <ClCompile Include="software\common\octtransapi\octtransapi_tcp\source\porting\linux\transport_tcp.c" />
+    <ClCompile Include="software\common\octtransapi\octtransapi_tcp\source\porting\win32\transport_tcp.c" />
+    <ClCompile Include="software\hwdeviceapi\gpio\porting\str9x\octstr9x_gpio.c" />
+    <ClCompile Include="software\hwdeviceapi\gpio\porting\template\template_gpio.c" />
+    <ClCompile Include="software\hwdeviceapi\spi\porting\str9x\octstr9x_spi.c" />
+    <ClCompile Include="software\hwdeviceapi\spi\porting\template\template_spi.c" />
+    <ClCompile Include="software\octmedia\porting\linux\source\MediaOs.cpp" />
+    <ClCompile Include="software\octmedia\porting\win32\source\MediaOs.cpp" />
+    <ClCompile Include="software\octmedia\source\CircBuffer.cpp" />
+    <ClCompile Include="software\octmedia\source\FileIoBuffer.cpp" />
+    <ClCompile Include="software\octmedia\source\LogService.cpp" />
+    <ClCompile Include="software\octmedia\source\MediaStream.cpp" />
+    <ClCompile Include="software\octmedia\source\MediaStreamEngine.cpp" />
+    <ClCompile Include="software\octmedia\source\MediaStreamFileParser.cpp" />
+    <ClCompile Include="software\octmedia\source\MediaStreamFileParserH263.cpp" />
+    <ClCompile Include="software\octmedia\source\MediaStreamFileParserH264.cpp" />
+    <ClCompile Include="software\octmedia\source\MediaStreamFileParserMPEG4.cpp" />
+    <ClCompile Include="software\octmedia\source\MediaStreamFileParserRgb.cpp" />
+    <ClCompile Include="software\octmedia\source\MediaStreamFileParserRiff.cpp" />
+    <ClCompile Include="software\octmedia\source\MediaStreamFileParserTEMPLATE.cpp" />
+    <ClCompile Include="software\octmedia\source\MediaStreamFileParserYuv.cpp" />
+    <ClCompile Include="software\octmedia\source\MediaStreamH264Common.cpp" />
+    <ClCompile Include="software\octmedia\source\MediaStreamPacket.cpp" />
+    <ClCompile Include="software\octmedia\source\MediaStreamPacketAudio.cpp" />
+    <ClCompile Include="software\octmedia\source\MediaStreamPacketH264.cpp" />
+    <ClCompile Include="software\octmedia\source\MediaStreamPacketRgb.cpp" />
+    <ClCompile Include="software\octmedia\source\MediaStreamPacketTEMPLATE.cpp" />
+    <ClCompile Include="software\octmedia\source\MediaStreamPacketVideo.cpp" />
+    <ClCompile Include="software\octmedia\source\MediaStreamPacketYuv.cpp" />
+    <ClCompile Include="software\octmedia\source\MediaStreamPlayer.cpp" />
+    <ClCompile Include="software\octmedia\source\MediaStreamRecorder.cpp" />
+    <ClCompile Include="software\octmedia\source\OctMediaFseFunctionAPI.cpp" />
+    <ClCompile Include="software\octmedia\source\TrackBuffer.cpp" />
+    <ClCompile Include="software\octpod\embedded\source\octpodembeddedapi.c" />
+    <ClCompile Include="software\octpod\embedded\source\octpodembeddedapi_session.c" />
+    <ClCompile Include="software\octpod\embedded\source\octpodembeddedapi_sysbdi.c" />
+    <ClCompile Include="software\octvc1pktapi\source\pktapi_cnct.c" />
+    <ClCompile Include="software\octvc1pktapi\source\pktapi_helper.c" />
+    <ClCompile Include="software\octvc1pktapi\source\pktapi_inst.c" />
+    <ClCompile Include="software\octvc1pktapi\source\pktapi_pkt.c" />
+    <ClCompile Include="software\octvc1pktapi\source\pktapi_sess.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Common.h" />
+    <ClInclude Include="octvoc.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="software\common\include\octcommon_base.h" />
+    <ClInclude Include="software\common\octosal\include\octosal.h" />
+    <ClInclude Include="software\common\octrs232api\include\octrs232api.h" />
+    <ClInclude Include="software\common\octtransapi\include\octtransapi.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\include\octtransapi_eth.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\include\octtransapi_eth_default.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\BaseTsd.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\bittypes.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\bucket_lookup.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\count_packets.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\Devioctl.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\Gnuc.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\ip6_misc.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\memory_t.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\normal_lookup.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\Ntddndis.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\Ntddpack.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\Packet32.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\pcap-bpf.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\pcap-int.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\pcap-stdinc.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\pcap.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\remote-ext.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\tcp_session.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\time_calls.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\tme.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\pcap\include\Win32-Extensions.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_eth\source\porting\win32\transport_ext.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_tcp\include\octtransapi_tcp.h" />
+    <ClInclude Include="software\common\octtransapi\octtransapi_tcp\include\octtransapi_tcp_default.h" />
+    <ClInclude Include="software\hwdeviceapi\gpio\include\octgpio.h" />
+    <ClInclude Include="software\hwdeviceapi\gpio\porting\str9x\octstr9x_gpio.h" />
+    <ClInclude Include="software\hwdeviceapi\include\octdevice_base.h" />
+    <ClInclude Include="software\hwdeviceapi\spi\include\octspi.h" />
+    <ClInclude Include="software\hwdeviceapi\spi\porting\str9x\octstr9x_spi.h" />
+    <ClInclude Include="software\include\octcodec\octcodec_fast_yuv.h" />
+    <ClInclude Include="software\include\octcodec\octcodec_fast_yuv_swap.h" />
+    <ClInclude Include="software\include\octcodec\octcodec_swap_hdrs.h" />
+    <ClInclude Include="software\include\octcodec\octcodec_yuv_extended.h" />
+    <ClInclude Include="software\include\octcodec\octcodec_yuv_extended_swap.h" />
+    <ClInclude Include="software\include\octdev_devices.h" />
+    <ClInclude Include="software\include\octdev_macro.h" />
+    <ClInclude Include="software\include\octdev_rc_base.h" />
+    <ClInclude Include="software\include\octdev_types.h" />
+    <ClInclude Include="software\include\octdev_types_swap.h" />
+    <ClInclude Include="software\include\octpkt\octpkt_hdr.h" />
+    <ClInclude Include="software\include\octpkt\octpkt_hdr_swap.h" />
+    <ClInclude Include="software\include\vocallo\cpp\octvc1_cpp_api.h" />
+    <ClInclude Include="software\include\vocallo\cpp\octvc1_cpp_api_swap.h" />
+    <ClInclude Include="software\include\vocallo\cpp\octvc1_cpp_default.h" />
+    <ClInclude Include="software\include\vocallo\cpp\octvc1_cpp_id.h" />
+    <ClInclude Include="software\include\vocallo\cpp\octvc1_cpp_rc.h" />
+    <ClInclude Include="software\include\vocallo\cpp\octvc1_cpp_version.h" />
+    <ClInclude Include="software\include\vocallo\ctrl\octvc1_ctrl_api.h" />
+    <ClInclude Include="software\include\vocallo\ctrl\octvc1_ctrl_api_swap.h" />
+    <ClInclude Include="software\include\vocallo\ctrl\octvc1_ctrl_id.h" />
+    <ClInclude Include="software\include\vocallo\ctrl\octvc1_ctrl_version.h" />
+    <ClInclude Include="software\include\vocallo\main\octvc1_main_api.h" />
+    <ClInclude Include="software\include\vocallo\main\octvc1_main_api_swap.h" />
+    <ClInclude Include="software\include\vocallo\main\octvc1_main_default.h" />
+    <ClInclude Include="software\include\vocallo\main\octvc1_main_evt.h" />
+    <ClInclude Include="software\include\vocallo\main\octvc1_main_evt_swap.h" />
+    <ClInclude Include="software\include\vocallo\main\octvc1_main_id.h" />
+    <ClInclude Include="software\include\vocallo\main\octvc1_main_rc.h" />
+    <ClInclude Include="software\include\vocallo\main\octvc1_main_version.h" />
+    <ClInclude Include="software\include\vocallo\net\octvc1_net_api.h" />
+    <ClInclude Include="software\include\vocallo\net\octvc1_net_api_swap.h" />
+    <ClInclude Include="software\include\vocallo\net\octvc1_net_default.h" />
+    <ClInclude Include="software\include\vocallo\net\octvc1_net_evt.h" />
+    <ClInclude Include="software\include\vocallo\net\octvc1_net_evt_swap.h" />
+    <ClInclude Include="software\include\vocallo\net\octvc1_net_id.h" />
+    <ClInclude Include="software\include\vocallo\net\octvc1_net_rc.h" />
+    <ClInclude Include="software\include\vocallo\net\octvc1_net_version.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_app.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_base.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_buffer.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_cursor.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_cursor_swap.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_eth.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_fifo.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_generic_rc.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_handle.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_handle_swap.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_id2string.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_ip.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_licensing_rc.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_list.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_list_swap.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_mac.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_macro.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_msg.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_msg_swap.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_privacy.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_rc2string.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_swap_hdrs.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_tone.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_udp.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_vlan.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_vlan_swap.h" />
+    <ClInclude Include="software\include\vocallo\octvc1_vspmp.h" />
+    <ClInclude Include="software\include\vocallo\octvocnet_pkt.h" />
+    <ClInclude Include="software\include\vocallo\octvocnet_pkt_swap.h" />
+    <ClInclude Include="software\include\vocallo\pkt_api\octvc1_pkt_api.h" />
+    <ClInclude Include="software\include\vocallo\pkt_api\octvc1_pkt_api_default.h" />
+    <ClInclude Include="software\include\vocallo\pkt_api\octvc1_pkt_api_rc.h" />
+    <ClInclude Include="software\include\vocallo\pkt_api\octvc1_pkt_api_version.h" />
+    <ClInclude Include="software\include\vocallo\vspmp_vid\octvc1_vspmp_vid_api.h" />
+    <ClInclude Include="software\include\vocallo\vspmp_vid\octvc1_vspmp_vid_api_swap.h" />
+    <ClInclude Include="software\include\vocallo\vspmp_vid\octvc1_vspmp_vid_default.h" />
+    <ClInclude Include="software\include\vocallo\vspmp_vid\octvc1_vspmp_vid_evt.h" />
+    <ClInclude Include="software\include\vocallo\vspmp_vid\octvc1_vspmp_vid_evt_swap.h" />
+    <ClInclude Include="software\include\vocallo\vspmp_vid\octvc1_vspmp_vid_id.h" />
+    <ClInclude Include="software\include\vocallo\vspmp_vid\octvc1_vspmp_vid_rc.h" />
+    <ClInclude Include="software\include\vocallo\vspmp_vid\octvc1_vspmp_vid_version.h" />
+    <ClInclude Include="software\include\vocallo\vspmp_voc\octvc1_vspmp_voc_api.h" />
+    <ClInclude Include="software\include\vocallo\vspmp_voc\octvc1_vspmp_voc_api_swap.h" />
+    <ClInclude Include="software\include\vocallo\vspmp_voc\octvc1_vspmp_voc_default.h" />
+    <ClInclude Include="software\include\vocallo\vspmp_voc\octvc1_vspmp_voc_evt.h" />
+    <ClInclude Include="software\include\vocallo\vspmp_voc\octvc1_vspmp_voc_evt_swap.h" />
+    <ClInclude Include="software\include\vocallo\vspmp_voc\octvc1_vspmp_voc_id.h" />
+    <ClInclude Include="software\include\vocallo\vspmp_voc\octvc1_vspmp_voc_rc.h" />
+    <ClInclude Include="software\include\vocallo\vspmp_voc\octvc1_vspmp_voc_version.h" />
+    <ClInclude Include="software\octmedia\include\fse\octmedia_fse_api.h" />
+    <ClInclude Include="software\octmedia\include\fse\octmedia_fse_api_priv.h" />
+    <ClInclude Include="software\octmedia\include\fse\octmedia_fse_default.h" />
+    <ClInclude Include="software\octmedia\include\fse\octmedia_fse_default_priv.h" />
+    <ClInclude Include="software\octmedia\include\fse\octmedia_fse_evt.h" />
+    <ClInclude Include="software\octmedia\include\fse\octmedia_fse_evt_priv.h" />
+    <ClInclude Include="software\octmedia\include\fse\octmedia_fse_id.h" />
+    <ClInclude Include="software\octmedia\include\fse\octmedia_fse_id_priv.h" />
+    <ClInclude Include="software\octmedia\include\fse\octmedia_fse_rc.h" />
+    <ClInclude Include="software\octmedia\include\fse\octmedia_fse_rc_priv.h" />
+    <ClInclude Include="software\octmedia\include\fse\octmedia_fse_version.h" />
+    <ClInclude Include="software\octmedia\include\octmedia_base.h" />
+    <ClInclude Include="software\octmedia\include\octmedia_fse_function.h" />
+    <ClInclude Include="software\octmedia\include\octmedia_id2string.h" />
+    <ClInclude Include="software\octmedia\include\octmedia_id2string_priv.h" />
+    <ClInclude Include="software\octmedia\include\octmedia_msg.h" />
+    <ClInclude Include="software\octmedia\include\octmedia_rc2string.h" />
+    <ClInclude Include="software\octmedia\porting\MediaOs.h" />
+    <ClInclude Include="software\octmedia\_include\_CircBuffer.h" />
+    <ClInclude Include="software\octmedia\_include\_FileIoBuffer.h" />
+    <ClInclude Include="software\octmedia\_include\_LogService.h" />
+    <ClInclude Include="software\octmedia\_include\_MediaStream.h" />
+    <ClInclude Include="software\octmedia\_include\_MediaStreamEngine.h" />
+    <ClInclude Include="software\octmedia\_include\_MediaStreamFileParser.h" />
+    <ClInclude Include="software\octmedia\_include\_MediaStreamFileParserH263.h" />
+    <ClInclude Include="software\octmedia\_include\_MediaStreamFileParserH264.h" />
+    <ClInclude Include="software\octmedia\_include\_MediaStreamFileParserMPEG4.h" />
+    <ClInclude Include="software\octmedia\_include\_MediaStreamFileParserRgb.h" />
+    <ClInclude Include="software\octmedia\_include\_MediaStreamFileParserRiff.h" />
+    <ClInclude Include="software\octmedia\_include\_MediaStreamFileParserTEMPLATE.h" />
+    <ClInclude Include="software\octmedia\_include\_MediaStreamFileParserYuv.h" />
+    <ClInclude Include="software\octmedia\_include\_MediaStreamH264CommonDefine.h" />
+    <ClInclude Include="software\octmedia\_include\_MediaStreamPacket.h" />
+    <ClInclude Include="software\octmedia\_include\_MediaStreamPacketAudio.h" />
+    <ClInclude Include="software\octmedia\_include\_MediaStreamPacketH264.h" />
+    <ClInclude Include="software\octmedia\_include\_MediaStreamPacketRgb.h" />
+    <ClInclude Include="software\octmedia\_include\_MediaStreamPacketTEMPLATE.h" />
+    <ClInclude Include="software\octmedia\_include\_MediaStreamPacketVideo.h" />
+    <ClInclude Include="software\octmedia\_include\_MediaStreamPacketYuv.h" />
+    <ClInclude Include="software\octmedia\_include\_MediaStreamPlayer.h" />
+    <ClInclude Include="software\octmedia\_include\_MediaStreamRecorder.h" />
+    <ClInclude Include="software\octmedia\_include\_MediaStreamRemote.h" />
+    <ClInclude Include="software\octmedia\_include\_MediaStreamYUVCommonDefine.h" />
+    <ClInclude Include="software\octmedia\_include\_TrackBuffer.h" />
+    <ClInclude Include="software\octpod\embedded\include\octpod_session.h" />
+    <ClInclude Include="software\octpod\embedded\include\octpod_sys_bdi.h" />
+    <ClInclude Include="software\octpod\include\octpodapi.h" />
+    <ClInclude Include="software\octpod\include\octpodapi_default.h" />
+    <ClInclude Include="software\octpod\include\octpodapi_rc.h" />
+    <ClInclude Include="software\octpod\include\octpodapi_rc2string.h" />
+    <ClInclude Include="software\octpod\include\octpodapi_version.h" />
+    <ClInclude Include="software\octvc1pktapi\include\pktapi_cnct.h" />
+    <ClInclude Include="software\octvc1pktapi\include\pktapi_common.h" />
+    <ClInclude Include="software\octvc1pktapi\include\pktapi_helper.h" />
+    <ClInclude Include="software\octvc1pktapi\include\pktapi_inst.h" />
+    <ClInclude Include="software\octvc1pktapi\include\pktapi_pkt.h" />
+    <ClInclude Include="software\octvc1pktapi\include\pktapi_sess.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="OCTVOC_SOURCE.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="software\octpod\embedded\octpod_readme.html" />
+    <None Include="software\octvc1pktapi\octvc1pktapi.def" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

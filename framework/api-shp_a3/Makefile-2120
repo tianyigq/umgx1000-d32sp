@@ -1,0 +1,22 @@
+TOPDIR = $(shell cd ../..; pwd)
+include $(TOPDIR)/rules.make
+
+DLLNAME := libshpa3.so
+
+SRCS=$(wildcard [a-z,A-Z]*.cpp)
+NOCOMPILESRCS=TcNo7_pcm.cpp Tcno7_shssm.cpp TcNo7_ssmapi.cpp
+COMPILESRCS=$(filter-out ${NOCOMPILESRCS} , ${SRCS})
+OBJS=$(patsubst %.cpp,%.o,$(COMPILESRCS))
+
+OBJS += $(COMPATOBJ)
+OBJS += $(FIFOUSEROBJ)
+OBJS += $(DSTUSEROBJ)
+OBJS += $(WORKDIR)/framework/ss7/server.impl-ss7server/MsuQueue.o
+OBJS += $(MD5OBJ)
+OBJS += b64.o
+
+CFLAGS +=-DSHP_A3_TRACE
+CFLAGS +=-DOCT_LINUX -DCONVERTHIGHLOW
+LIB +=-Wl,--version-script=api.map
+
+include $(TOPDIR)/common.make

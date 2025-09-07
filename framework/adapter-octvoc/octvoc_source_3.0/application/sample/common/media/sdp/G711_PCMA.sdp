@@ -1,0 +1,5 @@
+v=0 
+s=PCM A-law stream 
+c=IN IP4 192.168.10.100 
+m=audio 49152 RTP/AVP 8
+a=rtpmap:8 PCMA/8000 

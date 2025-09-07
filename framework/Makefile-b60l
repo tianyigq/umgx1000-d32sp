@@ -1,0 +1,31 @@
+#all: shdpci-shdusb_entry  shinitpci_entry   ss7_entry shp_a3_entry
+all:shinitpci_entry  ss7_entry shp_a3_entry
+
+clean: shdpci-shdusb_clean  shinitpci_clean shp_a3_clean ss7_clean
+
+shdpci-shdusb_entry:
+	(cd adapter.pci_usb-shdpci_shdusb; $(MAKE) -f Makefile-b60l )
+	(cd adapter.pci_usb-shdpci_shdusb; $(MAKE) usb=y -f Makefile-b60l)
+
+shdpci-shdusb_clean:
+	(cd adapter.pci_usb-shdpci_shdusb; $(MAKE) clean -f Makefile-b60l)
+	(cd adapter.pci_usb-shdpci_shdusb; $(MAKE) clean usb=y -f Makefile-b60l)
+
+
+shinitpci_entry:
+	(cd api.ext-shinitpci; $(MAKE) -f Makefile-b60l)
+
+shinitpci_clean:
+	(cd api.ext-shinitpci; $(MAKE) clean -f Makefile-b60l)
+
+shp_a3_entry:
+	(cd api-shp_a3; $(MAKE) -f Makefile-b60l)
+
+shp_a3_clean:
+	(cd api-shp_a3; $(MAKE) clean -f Makefile-b60l)
+
+ss7_entry:
+	(cd ss7; $(MAKE) -f Makefile-b60l)
+
+ss7_clean:
+	(cd ss7; $(MAKE) clean -f Makefile-b60l)

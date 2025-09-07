@@ -1,0 +1,572 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="AMD64 CHK|Win32">
+      <Configuration>AMD64 CHK</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="AMD64 FRE|Win32">
+      <Configuration>AMD64 FRE</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Template|Win32">
+      <Configuration>Template</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <SccProjectName>"$/SHP_A3", NPAAAAAA</SccProjectName>
+    <SccLocalPath>.</SccLocalPath>
+    <ProjectGuid>{7305082C-9CDE-4307-874A-25E8CDE68ECD}</ProjectGuid>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Template|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v120</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v120</PlatformToolset>
+    <UseOfMfc>false</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v120</PlatformToolset>
+    <UseOfMfc>false</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v120</PlatformToolset>
+    <UseOfMfc>false</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='AMD64 CHK|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <PlatformToolset>v120</PlatformToolset>
+    <UseOfMfc>false</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Template|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.Cpp.UpgradeFromVC60.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.Cpp.UpgradeFromVC60.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.Cpp.UpgradeFromVC60.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='AMD64 CHK|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.Cpp.UpgradeFromVC60.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='AMD64 CHK|Win32'">
+    <OutDir>.\Shssm__AMD64_CHK\</OutDir>
+    <IntDir>.\Shssm__AMD64_CHK\</IntDir>
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'">
+    <OutDir>.\Shssm__AMD64_FRE\</OutDir>
+    <IntDir>.\Shssm__AMD64_FRE\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>.\a3release\</OutDir>
+    <IntDir>.\a3release\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>.\Debug\</OutDir>
+    <IntDir>.\Debug\</IntDir>
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='AMD64 CHK|Win32'">
+    <ClCompile>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
+      <FunctionLevelLinking>false</FunctionLevelLinking>
+      <Optimization>Disabled</Optimization>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <WarningLevel>Level3</WarningLevel>
+      <MinimalRebuild>true</MinimalRebuild>
+      <AdditionalIncludeDirectories>../../;$(2003SDK)/include;../../common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;_USRDLL;SHSSM_EXPORTS;SHP_A3_TRACE;_WSPIAPI_COUNTOF;ENABLE_TRACE;_AMD64_;AMD64;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AssemblerListingLocation>.\Shssm__AMD64_CHK\</AssemblerListingLocation>
+      <BrowseInformation>true</BrowseInformation>
+      <PrecompiledHeaderOutputFile>.\Shssm__AMD64_CHK\Shssm.pch</PrecompiledHeaderOutputFile>
+      <ObjectFileName>.\Shssm__AMD64_CHK\</ObjectFileName>
+      <ProgramDataBaseFileName>.\Shssm__AMD64_CHK\</ProgramDataBaseFileName>
+    </ClCompile>
+    <PreLinkEvent>
+      <Command>del ..\..\..\Output\Build\PDB\SHP_A3.pdb</Command>
+    </PreLinkEvent>
+    <Midl>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <TypeLibraryName>.\Shssm__AMD64_CHK\Shssm.tlb</TypeLibraryName>
+      <MkTypLibCompatible>true</MkTypLibCompatible>
+      <TargetEnvironment>Win32</TargetEnvironment>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0804</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ResourceCompile>
+    <Bscmake>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>.\Shssm__AMD64_CHK\Shssm.bsc</OutputFile>
+    </Bscmake>
+    <Link>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <LinkDLL>true</LinkDLL>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ModuleDefinitionFile>.\ShSsm.def</ModuleDefinitionFile>
+      <OutputFile>../../../Output/Build/Output/x64/SHP_A3.dll</OutputFile>
+      <ImportLibrary>../../../Output/Build/Output/x64/SHP_A3.lib</ImportLibrary>
+      <AdditionalLibraryDirectories>$(2003SDK)/lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <BaseAddress>0x66300000</BaseAddress>
+      <AdditionalDependencies>winmm.lib;version.lib;ws2_32.lib;msacm32.lib;odbc32.lib;odbccp32.lib;Nafxcwd.lib;Libcmtd.lib;bufferoverflowu.lib;dbghelp.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalOptions> /machine:amd64  /mapinfo:lines /mapinfo:lines  /mapinfo:lines /mapinfo:lines   /mapinfo:lines </AdditionalOptions>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'">
+    <ClCompile>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
+      <FunctionLevelLinking>false</FunctionLevelLinking>
+      <Optimization>Disabled</Optimization>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <WarningLevel>Level3</WarningLevel>
+      <AdditionalIncludeDirectories>../../;../../common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>OS_MSWIN;WIN32;NDEBUG;_WINDOWS;_USRDLL;SHSSM_EXPORTS;SHP_A3_TRACE;_WSPIAPI_COUNTOF;_AMD64_;AMD64;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AssemblerOutput>All</AssemblerOutput>
+      <AssemblerListingLocation>.\Shssm__AMD64_FRE\</AssemblerListingLocation>
+      <BrowseInformation>true</BrowseInformation>
+      <PrecompiledHeaderOutputFile>.\Shssm__AMD64_FRE\Shssm.pch</PrecompiledHeaderOutputFile>
+      <ObjectFileName>.\Shssm__AMD64_FRE\</ObjectFileName>
+      <ProgramDataBaseFileName>.\Shssm__AMD64_FRE\</ProgramDataBaseFileName>
+      <AdditionalOptions> /EHsc </AdditionalOptions>
+    </ClCompile>
+    <PreLinkEvent>
+      <Command>del ..\..\..\Output\Build\PDB\x64\SHP_A3.pdb</Command>
+    </PreLinkEvent>
+    <Midl>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <TypeLibraryName>.\Shssm__AMD64_FRE\Shssm.tlb</TypeLibraryName>
+      <MkTypLibCompatible>true</MkTypLibCompatible>
+      <TargetEnvironment>Win32</TargetEnvironment>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0804</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ResourceCompile>
+    <Bscmake>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>debug/Shssm.bsc</OutputFile>
+    </Bscmake>
+    <Link>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <LinkDLL>true</LinkDLL>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ModuleDefinitionFile>.\ShSsm.def</ModuleDefinitionFile>
+      <OutputFile>../../../Output/Build/Output/x64/SHP_A3.dll</OutputFile>
+      <ImportLibrary>../../../Output/Build/Output/x64/SHP_A3.lib</ImportLibrary>
+      <BaseAddress>0x66300000</BaseAddress>
+      <AdditionalDependencies>winmm.lib;version.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;Libcmt.lib;bufferoverflowu.lib;dbghelp.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalOptions> /machine:amd64  /mapinfo:lines /OPT:REF /mapi  /mapinfo:lines /OPT:REF /mapinfo:lines /OPT:REF   /mapinfo:lines /OPT:REF </AdditionalOptions>
+      <OptimizeReferences>true</OptimizeReferences>
+      <Version>4.3</Version>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
+      <FunctionLevelLinking>false</FunctionLevelLinking>
+      <Optimization>Disabled</Optimization>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <WarningLevel>Level3</WarningLevel>
+      <AdditionalIncludeDirectories>../../;$(2003SDK)/include;../../common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>OS_MSWIN;WIN32;NDEBUG;_WINDOWS;_USRDLL;SHSSM_EXPORTS;SHP_A3_TRACE;_WSPIAPI_COUNTOF;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AssemblerOutput>All</AssemblerOutput>
+      <AssemblerListingLocation>.\a3release\</AssemblerListingLocation>
+      <BrowseInformation>true</BrowseInformation>
+      <PrecompiledHeaderOutputFile>.\a3release\Shssm.pch</PrecompiledHeaderOutputFile>
+      <ObjectFileName>.\a3release\</ObjectFileName>
+      <ProgramDataBaseFileName>.\a3release\</ProgramDataBaseFileName>
+    </ClCompile>
+    <PreLinkEvent>
+      <Command>del ..\..\..\Output\Build\PDB\SHP_A3.pdb</Command>
+    </PreLinkEvent>
+    <PostBuildEvent>
+      <Command>copy shpa3api.h ..\..\..\interface</Command>
+    </PostBuildEvent>
+    <Midl>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <TypeLibraryName>.\a3release\Shssm.tlb</TypeLibraryName>
+      <MkTypLibCompatible>true</MkTypLibCompatible>
+      <TargetEnvironment>Win32</TargetEnvironment>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0804</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ResourceCompile>
+    <Bscmake>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>debug/Shssm.bsc</OutputFile>
+    </Bscmake>
+    <Link>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <LinkDLL>true</LinkDLL>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Console</SubSystem>
+      <ModuleDefinitionFile>.\ShSsm.def</ModuleDefinitionFile>
+      <OutputFile>../../../Output/BUILD/Output/SHP_A3.dll</OutputFile>
+      <ImportLibrary>../../../Output/Build/Output/SHP_A3.lib</ImportLibrary>
+      <AdditionalLibraryDirectories>$(2003SDK)/lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <BaseAddress>0x66300000</BaseAddress>
+      <AdditionalDependencies>winmm.lib;version.lib;ws2_32.lib;odbc32.lib;odbccp32.lib;dbghelp.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalOptions> /mapinfo:lines  /mapinfo:lines /OPT:REF /mapinfo:lines  /mapinfo:lines /OPT:REF </AdditionalOptions>
+      <OptimizeReferences>true</OptimizeReferences>
+      <Version>4.3</Version>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
+      <FunctionLevelLinking>false</FunctionLevelLinking>
+      <Optimization>Disabled</Optimization>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <WarningLevel>Level3</WarningLevel>
+      <MinimalRebuild>true</MinimalRebuild>
+      <AdditionalIncludeDirectories>../../;$(2003SDK)/include;../../common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>OS_MSWIN;WIN32;_DEBUG;_WINDOWS;_USRDLL;SHSSM_EXPORTS;SHP_A3_TRACE;_WSPIAPI_COUNTOF;ENABLE_TRACE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AssemblerListingLocation>.\Debug\</AssemblerListingLocation>
+      <BrowseInformation>true</BrowseInformation>
+      <PrecompiledHeaderOutputFile>.\Debug\Shssm.pch</PrecompiledHeaderOutputFile>
+      <ObjectFileName>.\Debug\</ObjectFileName>
+      <ProgramDataBaseFileName>.\Debug\</ProgramDataBaseFileName>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+    </ClCompile>
+    <PreLinkEvent>
+      <Command>del ..\..\..\Output\Build\PDB\SHP_A3.pdb</Command>
+    </PreLinkEvent>
+    <Midl>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <TypeLibraryName>.\Debug\Shssm.tlb</TypeLibraryName>
+      <MkTypLibCompatible>true</MkTypLibCompatible>
+      <TargetEnvironment>Win32</TargetEnvironment>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0804</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ResourceCompile>
+    <Bscmake>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>.\Debug\Shssm.bsc</OutputFile>
+    </Bscmake>
+    <Link>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <LinkDLL>true</LinkDLL>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Console</SubSystem>
+      <ModuleDefinitionFile>.\ShSsm.def</ModuleDefinitionFile>
+      <OutputFile>../../../Output/BUILD/Output/SHP_A3.dll</OutputFile>
+      <ImportLibrary>../../../Output/Build/Output/SHP_A3.lib</ImportLibrary>
+      <AdditionalLibraryDirectories>$(2003SDK)/lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <BaseAddress>0x66300000</BaseAddress>
+      <AdditionalDependencies>winmm.lib;version.lib;ws2_32.lib;msacm32.lib;odbc32.lib;odbccp32.lib;dbghelp.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalOptions> /mapinfo:lines  /mapinfo:lines /mapinfo:lines  /mapinfo:lines </AdditionalOptions>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="b64.cpp" />
+    <ClCompile Include="Comfax.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="Conf.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="DigitalTelRec.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="DSTAnalyse.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="DSTRouter.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="em.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="emc.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="event.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="FSK.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="Gsm.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="h323.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="HwDll.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="IbmRecognize.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="Index.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="IP.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="IPAnalyzerInterface.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="IPRecorder.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="Isdn.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="IsdnCall.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="Isup.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="Isup_pack.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="Isup_pcm.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="Isup_Unpack.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="..\..\kernel\voip_537\common\common\md5.c">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="MediaCh.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="..\..\common\mcmmn\mFIFO.c">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="..\ss7\server.impl-ss7server\MsuQueue.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="PCM.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="RcvFSK.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="RecCh.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="RtpFwd.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="SCMServer.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="SHN240.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="ShSsm.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="SipExport.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="SipInterface.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="SipLogical.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="SipMedia.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="SipObjects.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="Spy.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="SpyDASS2_DL.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="SpyDASS2_Msg.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="SpyDL_Analyse.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="SpyISDNAnalyseMsg.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="SpyIsup.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="SpyMtp2.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="SpyTup.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="SS1.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="SS1Spy.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="Ss7Client.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="SsmApi.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="STBus.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="TcapSccp.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="tiff.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="Tup.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="UserCh.cpp">
+      <AdditionalOptions Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'"> /EHsc   /EHsc </AdditionalOptions>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="b64.h" />
+    <ClInclude Include="event.h" />
+    <ClInclude Include="AutoBuild.h" />
+    <ClInclude Include="Comfax.h" />
+    <ClInclude Include="Conf.h" />
+    <ClInclude Include="DigitalTelRec.h" />
+    <ClInclude Include="DigitalTelRecFunc.h" />
+    <ClInclude Include="DSTAnalyse.h" />
+    <ClInclude Include="DSTAnalyseFunc.h" />
+    <ClInclude Include="DSTRouter.h" />
+    <ClInclude Include="em.h" />
+    <ClInclude Include="emc.h" />
+    <ClInclude Include="FSK.h" />
+    <ClInclude Include="FskFunc.h" />
+    <ClInclude Include="Gsm.h" />
+    <ClInclude Include="h323.h" />
+    <ClInclude Include="HwDll.h" />
+    <ClInclude Include="IbmRecognize.h" />
+    <ClInclude Include="index.h" />
+    <ClInclude Include="IPAnalyzerInterface.h" />
+    <ClInclude Include="IPRecorder.h" />
+    <ClInclude Include="IsdnCall.h" />
+    <ClInclude Include="ISUP.H" />
+    <ClInclude Include="Isup_pack.h" />
+    <ClInclude Include="Isup_pcm.h" />
+    <ClInclude Include="Isup_Unpack.h" />
+    <ClInclude Include="..\..\Common\MCMMN\mCONST.h" />
+    <ClInclude Include="..\..\kernel\voip_537\common\common\md5.h" />
+    <ClInclude Include="mediach.h" />
+    <ClInclude Include="PCM.h" />
+    <ClInclude Include="RecCh.h" />
+    <ClInclude Include="RecChFunc.h" />
+    <ClInclude Include="RtpFwd.h" />
+    <ClInclude Include="Scma3.h" />
+    <ClInclude Include="SHN240.h" />
+    <ClInclude Include="shpa3api.h" />
+    <ClInclude Include="ShSsm.h" />
+    <ClInclude Include="SipExport.h" />
+    <ClInclude Include="SipInterface.h" />
+    <ClInclude Include="SipLogical.h" />
+    <ClInclude Include="SipMedia.h" />
+    <ClInclude Include="SipObjects.h" />
+    <ClInclude Include="Spy.h" />
+    <ClInclude Include="spyCtrlConstDef.h" />
+    <ClInclude Include="SpyDL_CtrlConstDef.h" />
+    <ClInclude Include="SpyDL_ISDN.H" />
+    <ClInclude Include="SpyDL_ISDNConstDef.h" />
+    <ClInclude Include="SpyISDN.h" />
+    <ClInclude Include="SpyISDNConstDef.h" />
+    <ClInclude Include="SS1.h" />
+    <ClInclude Include="SS1Func.h" />
+    <ClInclude Include="SS1Spy.h" />
+    <ClInclude Include="SS1SpyFunc.h" />
+    <ClInclude Include="Ss7Clnt.h" />
+    <ClInclude Include="..\MCMMN\Ss7Msu.h" />
+    <ClInclude Include="STBus.h" />
+    <ClInclude Include="STBusFunc.h" />
+    <ClInclude Include="TcapSccp.h" />
+    <ClInclude Include="tcpclient.h" />
+    <ClInclude Include="tiff.h" />
+    <ClInclude Include="TUP.h" />
+    <ClInclude Include="UserCh.h" />
+    <ClInclude Include="UserChFunc.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="ShSsm.def">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='AMD64 CHK|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
+    </CustomBuild>
+    <CustomBuild Include="cursor1.cur" />
+    <CustomBuild Include="..\..\..\output\BUILD\Output\ModRc2.exe">
+      <Command Condition="'$(Configuration)|$(Platform)'=='AMD64 CHK|Win32'">..\..\..\output\BUILD\Output\ModRc2.exe shssm.rc</Command>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='AMD64 CHK|Win32'">$(TargetName);%(Outputs)</Outputs>
+      <Command Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'">..\..\..\output\BUILD\Output\ModRc2.exe shssm.rc</Command>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='AMD64 FRE|Win32'">$(TargetName);%(Outputs)</Outputs>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">..\..\..\output\BUILD\Output\ModRc2.exe Shssm.rc2</Command>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(TargetName);%(Outputs)</Outputs>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">..\..\..\output\BUILD\Output\ModRc2.exe shssm.rc</Command>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(TargetName);%(Outputs)</Outputs>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="icon1.ico" />
+    <Image Include="icon2.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="ShSsm.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="api.map" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

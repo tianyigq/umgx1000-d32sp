@@ -1,0 +1,22 @@
+TOPDIR = $(shell cd ../../..; pwd)
+include $(TOPDIR)/rules.make
+
+DLLNAME := libuserno7.so
+
+OBJS += tup.o
+OBJS += __pcm.o
+OBJS += __shssm.o
+OBJS += __ssmapi.o
+OBJS += Isup.o
+OBJS += Isup_pack.o
+OBJS +=	Isup_pcm.o
+OBJS += Isup_Unpack.o
+OBJS += Ss7Client.o
+OBJS += $(COMPATOBJ)
+OBJS += $(FIFOUSEROBJ)
+OBJS += $(DSTUSEROBJ)
+OBJS += $(WORKDIR)/Protocol/SS7/NO.7SERVER/SS7Server/SS7Server/MsuQueue.o
+CFLAGS +=-DSHP_A3_TRACE 
+CFLAGS +=-DTcNo7_EXPORTS
+
+include $(TOPDIR)/common.make

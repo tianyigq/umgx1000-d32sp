@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<makefile>
+
+  <exe id="drivers.framework.ss7.server [ss7monitor]" template="default">
+    <!-- Settings -->
+    <exename>ss7monitor</exename>
+    <include>drivers/common</include>
+    <include>drivers/framework/ss7/server.impl-ss7server</include>
+    <app-type>gui</app-type>
+    <define>_AFXDLL</define>
+    <set var="source_path">drivers/framework/ss7/server-ss7monitor_ss7d/windows/</set>
+    <define>_CRT_SECURE_NO_WARNINGS</define>
+    <!-- Source -->
+    <sources>$(source_path)StdAfx.cpp</sources>
+    <sources>$(source_path)Ss7MonitorDlg.cpp</sources>
+    <sources>$(source_path)Watchdog.cpp</sources>
+    <sources>$(source_path)EnglishEditionLab.cpp</sources>
+    <sources>$(source_path)Ss7Monitor.cpp</sources>
+    <sources>$(source_path)Ss7Monitor.rc</sources>
+    <headers>$(source_path)ShpA3Api.h</headers>
+    <headers>$(source_path)resource.h</headers>
+    <headers>$(source_path)Ss7Monitor.h</headers>
+    <headers>$(source_path)EnglishEditionLab.h</headers>
+    <headers>$(source_path)ISUP.H</headers>
+    <headers>$(source_path)Ss7MonitorDlg.h</headers>
+    <headers>$(source_path)Ss7ServerApi.h</headers>
+    <headers>$(source_path)ioctl.h</headers>
+    <headers>$(source_path)StdAfx.h</headers>
+    <headers>$(source_path)Watchdog.h</headers>
+  </exe>
+
+</makefile>

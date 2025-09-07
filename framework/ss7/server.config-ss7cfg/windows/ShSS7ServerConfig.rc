@@ -1,0 +1,639 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Chinese (P.R.C.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)
+#ifdef _WIN32
+LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_SIMPLIFIED
+#pragma code_page(936)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 4, 2\r\n"
+    "#pragma code_page(936)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\ShSS7ServerConfig.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""l.chs\\afxres.rc""          // Standard components\r\n"
+    "#endif\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\ShSS7ServerConfig.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#ifdef __AFXRES_RC__\r\n"
+    "#undef __AFXRES_RC__\r\n"
+    "#endif\r\n"
+    "#include ""afxres.rc""          // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON    DISCARDABLE     "res\\ShSS7ServerConfig.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_SHSS7SERVERCONFIG_DIALOG DIALOGEX 0, 0, 542, 351
+STYLE DS_MODALFRAME | DS_3DLOOK | DS_CENTER | WS_MINIMIZEBOX | WS_POPUP | 
+    WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+FONT 9, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    CONTROL         "List1",IDC_LIST_Client,"SysListView32",LVS_REPORT | 
+                    LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,12,47,84,85
+    CONTROL         "List2",IDC_LIST_DPC,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,348,47,188,85
+    PUSHBUTTON      "增加",IDC_BUTTON_Ss7LinkAdd,106,136,32,14
+    PUSHBUTTON      "修改",IDC_BUTTON_SS7LinkEdit,138,136,32,14
+    PUSHBUTTON      "删除",IDC_BUTTON_SS7LinkDel,170,136,32,14
+    CONTROL         "List3",IDC_LIST_SS7Link,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | WS_BORDER | WS_TABSTOP,102,47,104,85
+    GROUPBOX        "信令链路",IDC_STATIC_SS7C7,100,37,108,118
+    GROUPBOX        "DPC设置",IDC_STATIC_SS7C15,345,37,193,118
+    PUSHBUTTON      "增加",IDC_BUTTON_DPCAdd,388,136,32,14
+    PUSHBUTTON      "修改",IDC_BUTTON_DPCEdit,420,136,32,14
+    PUSHBUTTON      "删除",IDC_BUTTON_DPCDel,452,136,32,14
+    GROUPBOX        "客户端",IDC_STATIC_SS7C3,9,37,90,118
+    PUSHBUTTON      "增加",IDC_BUTTON_Client_Add,11,136,29,14
+    PUSHBUTTON      "修改",IDC_BUTTON_Client_Edit,41,136,28,14
+    PUSHBUTTON      "删除",IDC_BUTTON_Client_Del,70,136,26,14
+    LTEXT           "服务器1 IP:",IDC_STATIC_SS7C2,130,14,46,12
+    CONTROL         "IPAddress3",IDC_IPADDRESS_Server1IP,"SysIPAddress32",
+                    WS_TABSTOP,179,14,78,12
+    LTEXT           "服务器2 IP:",IDC_STATIC_SS7C30,267,14,46,12
+    CONTROL         "IPAddress3",IDC_IPADDRESS_Server2IP,"SysIPAddress32",
+                    WS_TABSTOP,317,14,78,12
+    LTEXT           "OPC:",IDC_STATIC,22,17,19,12
+    EDITTEXT        IDC_EDIT_OPC_Edit1,45,15,19,12,ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    EDITTEXT        IDC_EDIT_OPC_Edit2,74,15,19,12,ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    EDITTEXT        IDC_EDIT_OPC_Edit3,103,15,18,12,ES_AUTOHSCROLL | 
+                    ES_NUMBER
+    LTEXT           ".",IDC_STATIC,66,15,8,12
+    LTEXT           ".",IDC_STATIC,94,15,8,12
+    GROUPBOX        "链路组",IDC_STATIC_SS7C11,210,37,134,118
+    CONTROL         "List1",IDC_LIST_LinkSet,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,212,47,130,85
+    PUSHBUTTON      "增加",IDC_BUTTON_LinkSet_Add,227,136,32,14
+    PUSHBUTTON      "修改",IDC_BUTTON_LinkSet_Edit,260,136,32,14
+    PUSHBUTTON      "删除",IDC_BUTTON_LinkSet_Del,292,136,32,14
+    CONTROL         "List2",IDC_LIST_CIC_PCM,"SysListView32",LVS_REPORT | 
+                    WS_BORDER | WS_TABSTOP,14,182,519,89
+    PUSHBUTTON      "保存",IDC_BUTTON_Save,408,325,40,14
+    GROUPBOX        "高级设置",IDC_STATIC_SS7C29,9,308,311,32
+    CONTROL         "网关方式启动",IDC_CHECK_LoadCTI,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,20,320,102,14
+    PUSHBUTTON      "打开",IDC_BUTTON_Open,368,325,40,14
+    PUSHBUTTON      "删除",IDC_BUTTON_CIC_Del,71,278,30,14
+    LTEXT           "TUP消息缺省发往",IDC_STATIC_SS7C23,102,280,102,10,0,
+                    WS_EX_RIGHT
+    EDITTEXT        IDC_EDIT_CIC_Default,205,278,19,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "修改",IDC_BUTTON_CIC_Edit,43,278,28,14
+    PUSHBUTTON      "增加",IDC_BUTTON_CIC_Add,14,278,29,14
+    PUSHBUTTON      "另存为",IDC_BUTTON_SaveAs,448,325,40,14
+    PUSHBUTTON      "退出",IDC_BUTTON_Exit,488,325,40,14
+    LTEXT           "#IP(-1表示没有缺省客户端IP)",IDC_STATIC_IP,229,280,124,
+                    10
+    PUSHBUTTON      "缺省",IDC_BUTTON_Default,328,325,40,14
+    LTEXT           "信令点码编码标准",IDC_STATIC_SS7C31,397,14,105,12,0,
+                    WS_EX_RIGHT
+    CONTROL         "发送测试消息",IDC_CHECK_SendSNT,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,126,319,101,14
+    GROUPBOX        "基本设置",IDC_STATIC_SS7C1,9,4,532,27
+    COMBOBOX        IDC_COMBO_SP_Code,504,12,34,49,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Tab1",IDC_CIC_TAB,"SysTabControl32",0x0,7,161,533,140
+    CONTROL         "自动获取OPC/DPC",IDC_CHECK_AUTOGETOPCDPC,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,235,318,77,15
+END
+
+IDD_DIALOG_Client DIALOG DISCARDABLE  0, 0, 160, 81
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "客户端IP设置"
+FONT 9, "宋体"
+BEGIN
+    DEFPUSHBUTTON   "确定",IDOK,31,60,41,14
+    PUSHBUTTON      "取消",IDCANCEL,92,60,41,14
+    CONTROL         "IPAddress1",IDC_IPADDRESS_IP,"SysIPAddress32",
+                    WS_TABSTOP,28,24,106,14
+    GROUPBOX        "客户端IP地址设置",IDC_STATIC_CLIE2,7,7,146,44
+END
+
+IDD_DIALOG_LINK DIALOGEX 0, 0, 163, 95
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "信令链路设置"
+FONT 9, "宋体", 0, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "确定",IDOK,35,74,41,14
+    PUSHBUTTON      "取消",IDCANCEL,87,74,41,14
+    GROUPBOX        "信令链路设置",IDC_STATIC_LINK2,7,10,149,58
+    LTEXT           "个客户端上",IDC_STATIC_LINK4,73,30,74,11
+    EDITTEXT        IDC_EDIT_IP_NUM,49,28,23,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_PCM_NUM,49,45,23,14,ES_AUTOHSCROLL
+    LTEXT           "条PCM",IDC_STATIC_LINK6,75,47,74,11
+    LTEXT           "第",IDC_STATIC_LINK3,22,29,24,11,0,WS_EX_RIGHT
+    LTEXT           "第",IDC_STATIC_LINK5,22,48,24,11,0,WS_EX_RIGHT
+END
+
+IDD_DIALOG_LinkSet DIALOGEX 0, 0, 235, 145
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "链路组设置"
+FONT 9, "宋体", 0, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "确定",IDOK,69,124,41,14
+    PUSHBUTTON      "取消",IDCANCEL,131,124,40,14
+    GROUPBOX        "链路组设置",IDC_STATIC_LSET2,7,11,221,99
+    EDITTEXT        IDC_EDIT_Link2,33,46,25,16,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_EDIT_Link1,33,24,26,16,ES_AUTOHSCROLL
+    LTEXT           "条信令链路与",IDC_STATIC_LSET4,61,26,138,11
+    LTEXT           "第",IDC_STATIC_LSET3,13,26,15,8
+    LTEXT           "第",IDC_STATIC_LSET5,13,48,15,8
+    LTEXT           "条信令链路",IDC_STATIC_LSET6,61,48,80,11
+    CONTROL         "双链路",IDC_CHECK_DoubleLink,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,142,46,82,13
+    LTEXT           "对应OPC:",IDC_STATIC_LSET8,13,70,74,8
+    EDITTEXT        IDC_EDIT_OPC1,87,69,25,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_OPC2,121,69,25,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_OPC3,155,69,25,12,ES_AUTOHSCROLL
+    CTEXT           ".",IDC_STATIC,113,70,8,11,0,WS_EX_TRANSPARENT
+    CTEXT           ".",IDC_STATIC,147,70,8,11,0,WS_EX_TRANSPARENT
+    CONTROL         "缺省OPC",IDC_CHECK_DefaultOpc,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,13,91,133,10
+END
+
+IDD_DIALOG_DPC DIALOGEX 0, 0, 227, 125
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "DPC设置"
+FONT 9, "宋体", 0, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "确定",IDOK,69,106,41,14
+    PUSHBUTTON      "取消",IDCANCEL,116,106,41,14
+    GROUPBOX        "DPC设置",IDC_STATIC_DDPC2,7,7,213,89
+    LTEXT           "信令点码:",IDC_STATIC_DDPC3,14,43,99,10,0,WS_EX_RIGHT
+    EDITTEXT        IDC_EDIT_DPC1,119,42,25,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_DPC2,152,42,25,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_DPC3,187,42,25,12,ES_AUTOHSCROLL
+    CTEXT           ".",IDC_STATIC,145,43,8,11,0,WS_EX_TRANSPARENT
+    CTEXT           ".",IDC_STATIC,179,43,8,11,0,WS_EX_TRANSPARENT
+    LTEXT           "对应链路组:",IDC_STATIC_DDPC4,13,75,100,10,0,
+                    WS_EX_RIGHT
+    EDITTEXT        IDC_EDIT_LinkSet,119,74,30,12,ES_AUTOHSCROLL
+    LTEXT           "局端SP编码:",IDC_STATIC_DDPC5,14,59,99,10,0,WS_EX_RIGHT
+    EDITTEXT        IDC_EDIT_UPDPC1,119,59,25,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_UPDPC2,152,59,25,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_UPDPC3,187,59,25,12,ES_AUTOHSCROLL
+    CTEXT           ".",IDC_STATIC,145,59,8,11,0,WS_EX_TRANSPARENT
+    CTEXT           ".",IDC_STATIC,179,59,8,11,0,WS_EX_TRANSPARENT
+    CONTROL         "直连",IDC_RADIO_STAIGHT,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP,17,22,88,10
+    CONTROL         "准直连",IDC_RADIO_SEMI,"Button",BS_AUTORADIOBUTTON,119,
+                    22,91,10
+END
+
+IDD_DIALOG_CIC DIALOG DISCARDABLE  0, 0, 246, 133
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "CIC路由设置"
+FONT 9, "宋体"
+BEGIN
+    DEFPUSHBUTTON   "确定",IDOK,71,114,41,14
+    PUSHBUTTON      "取消",IDCANCEL,130,114,41,14
+    GROUPBOX        "CIC路由设置",IDC_STATIC_DCIC2,7,7,231,100
+    LTEXT           "#客户端的",IDC_STATIC_DCIC6,63,57,50,9
+    LTEXT           "#PCM",IDC_STATIC_DCIC7,142,57,22,9
+    EDITTEXT        IDC_EDIT_IP,31,56,30,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_LOCALPCM,116,56,21,13,ES_AUTOHSCROLL
+    LTEXT           "消息路由到：",IDC_STATIC_DCIC3,16,39,64,10
+    EDITTEXT        IDC_EDIT_DPC,16,19,19,13,ES_AUTOHSCROLL
+    LTEXT           "#DPC的",IDC_STATIC_DCIC4,39,21,28,11
+    EDITTEXT        IDC_EDIT_CICPCM,67,19,19,13,ES_AUTOHSCROLL
+    LTEXT           "#CIC_PCM(CIC范围",IDC_STATIC_DCIC8,90,21,72,11
+    EDITTEXT        IDC_EDIT_CIC1,163,19,19,13,ES_AUTOHSCROLL | WS_DISABLED
+    LTEXT           "-",IDC_STATIC,183,21,8,11
+    EDITTEXT        IDC_EDIT_CIC2,191,19,19,13,ES_AUTOHSCROLL | WS_DISABLED
+    LTEXT           ")",IDC_STATIC,214,21,8,11
+    EDITTEXT        IDC_EDIT_PCM_Number,80,89,19,13,ES_AUTOHSCROLL
+    LTEXT           "为此DPC连续添加",IDC_STATIC_DCIC9,16,91,62,8
+    LTEXT           "条CIC_PCM消息路由",IDC_STATIC_DCIC10,104,91,122,8
+END
+
+
+#ifndef _MAC
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+#include "../../../api-shp_a3/Shssm.rc2"
+
+#endif    // !_MAC
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_SHSS7SERVERCONFIG_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 541
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 344
+    END
+
+    IDD_DIALOG_Client, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 153
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 74
+    END
+
+    IDD_DIALOG_LINK, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 156
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 88
+    END
+
+    IDD_DIALOG_LinkSet, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 228
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 138
+    END
+
+    IDD_DIALOG_DPC, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 220
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 118
+    END
+
+    IDD_DIALOG_CIC, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 239
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 126
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_SHSS7SERVERCONFIG_DIALOG DLGINIT
+BEGIN
+    IDC_COMBO_SP_Code, 0x403, 3, 0
+0x3432, "\000" 
+    IDC_COMBO_SP_Code, 0x403, 3, 0
+0x3431, "\000" 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_INIT1               "七号信令服务器配置程序-[%s]"
+    IDS_INITDPC1            "编号"
+    IDS_INITDPC2            "编码"
+    IDS_INITDPC3            "对应链路组"
+    IDS_INITLINKSET1        "编号"
+    IDS_INITLINKSET2        "信令链路"
+    IDS_INITLINKSET3        "对应OPC"
+    IDS_INITCICPCM1         "编号"
+    IDS_INITCICPCM2         "DPC编号"
+    IDS_INITCICPCM3         "CIC_PCM"
+    IDS_INITCICPCM4         "CIC范围"
+    IDS_INITCICPCM5         "本地PCM地址"
+    IDS_INITCLIENT1         "编号"
+    IDS_INITCLIENT2         "IP地址"
+    IDS_INITSS7LINK1        "编号"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_INITSS7LINK2        "物理地址"
+    IDS_SS7LINKADD1         "信令链路数最大为%d条"
+    IDS_SS7LINKADD2         "客户端IP[%d]没有被设置"
+    IDS_SS7LINKADD3         "与信令链路[%d]重复"
+    IDS_SS7LINKEDIT1        "与[%d]设置重复"
+    IDS_SS7LINKDEL1         "错误：只能从最后一条信令链路开始删除！"
+    IDS_SS7LINKDEL2         "错误：该信令链路已被引用，不能被删除！"
+    IDS_DPCADD1             "错误：DPC最大为%d个"
+    IDS_DPCADD2             "错误：与DPC[%d]设置重复"
+    IDS_DPCADD3             "错误：链路组[%d]没有被配置"
+    IDS_DPCADD4             "错误：链路组[%d]已被引用"
+    IDS_CLIENTADD1          "客户端设置数目最大为%d"
+    IDS_CLIENTADD2          "错误：请输入正确！"
+    IDS_DPCEDIT1            "错误：与DPC[%d]设置重复"
+    IDS_DPCEDIT2            "错误：链路组[%d]没有被配置"
+    IDS_DPCEDIT3            "错误：链路组[%d]已被引用"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_CLIENTDEL1          "错误：只能从最后一个客户端开始删除"
+    IDS_CLIENTDEL2          "已被信令链路[%d]引用，不能被删除"
+    IDS_CLIENTDEL3          "已被CIC表引用，不能被删除"
+    IDS_LINKSETADD1         "最大链路组为%d组"
+    IDS_LINKSETADD2         "错误：信令链路[%d]没有被配置"
+    IDS_LINKSETADD3         "错误：信令链路[%d]已被设置为链路组成员"
+    IDS_LINKSETADD4         "信令链路[%d]没有被配置"
+    IDS_LINKSETADD5         "两条信令链路设置重复"
+    IDS_LINKSETADD6         "错误:信令链路[%d]已被设置为链路组成员"
+    IDS_LINKSETADD7         "缺省"
+    IDS_LINKSETDEL1         "错误：只能从最后一个链路组开始删除！"
+    IDS_LINKSETDEL2         "错误：该链路组已被引用，不能被删除！"
+    IDS_CICADD1             "错误：DPC[%d]没有配置,请检查"
+    IDS_CICADD2             "错误：CIC_PCM[%d]超出范围0..127,请检查"
+    IDS_CICADD3             "错误：客户端IP[%d]没有配置,请检查"
+    IDS_CICADD4             "错误：DPC[%d]:CIC_PCM[%d]已配置,请检查"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_CICADD5             "错误：%s 已分配,请检查"
+    IDS_OPEN1               "配置文件(*.ini)|*.ini|所有(*.*)|*.*|"
+    IDS_SAVE1               "保存为"
+    IDS_SAVE2               "请设置完整OPC"
+    IDS_SAVE3               "Please set complete OPC"
+    IDS_SAVE4               "请设置服务器1地址"
+    IDS_SAVE5               "成功保存到 %s"
+    IDS_INITSYS1            "七号信令服务器配置程序-[No File]"
+    IDS_MAINERROR1          "错误：%d#IP客户端没有定义!"
+    IDS_MAINERROR2          "错误：只能为24或14位点码标准!"
+    IDS_STP_CODE            "信令转接点"
+    IDS_SP_CODE             "局端SP"
+    IDS_ONLY_SP_CODE        "信令点码"
+    IDS_WARNING_SAMEDPC     "您设置的信令转接点的DPC与局端SP的DPC相同。点击“确定”设置为直连模式，点击“取消”重新设置DPC。"
+    IDS_NONE                "无"
+    IDS_DIRECT_CONN         "直连"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_TUP_CIC             "TUP CIC路由设置"
+    IDS_ISUP_CIC            "ISUP CIC路由设置"
+    IDS_DEFAULT_TUP_IP      "TUP消息缺省发往"
+    IDS_DEFAULT_ISUP_IP     "ISUP消息缺省发往"
+END
+
+#endif    // Chinese (P.R.C.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+#ifndef _MAC
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 2,0,0,1
+ PRODUCTVERSION 2,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "Comments", "\0"
+            VALUE "CompanyName", "\0"
+            VALUE "FileDescription", "Configuration program for SS7 server\0"
+            VALUE "FileVersion", "2, 0, 0, 1\0"
+            VALUE "InternalName", "SS7Cfg\0"
+            VALUE "LegalCopyright", "Copyright (c) 2007\0"
+            VALUE "LegalTrademarks", "\0"
+            VALUE "OriginalFilename", "SS7Cfg.exe\0"
+            VALUE "PrivateBuild", "\0"
+            VALUE "ProductName", "SS7Cfg\0"
+            VALUE "ProductVersion", "2, 0, 0, 1\0"
+            VALUE "SpecialBuild", "\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+#endif    // !_MAC
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_INIT1               "Configuration program for SS7 server-[%s]"
+    IDS_INITDPC1            "Number"
+    IDS_INITDPC2            "Code"
+    IDS_INITDPC3            "Link group number"
+    IDS_INITLINKSET1        "Number"
+    IDS_INITLINKSET2        "Signaling link number"
+    IDS_INITLINKSET3        "Corresponding OPC"
+    IDS_INITCICPCM1         "Number"
+    IDS_INITCICPCM2         "DPC number"
+    IDS_INITCICPCM3         "CIC_PCM"
+    IDS_INITCICPCM4         "CIC range"
+    IDS_INITCICPCM5         "Local PCM address"
+    IDS_INITCLIENT1         "Number"
+    IDS_INITCLIENT2         "IP address"
+    IDS_INITSS7LINK1        "Number"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_INITSS7LINK2        "Physical address"
+    IDS_SS7LINKADD1         "Maximun of signaling links is %d"
+    IDS_SS7LINKADD2         "Client IP[%d] is not configured"
+    IDS_SS7LINKADD3         "same to signaling link [%d]"
+    IDS_SS7LINKEDIT1        "same configuration as signaling link [%d]"
+    IDS_SS7LINKDEL1         "Error:deletion operation must begin with last signaling link!"
+    IDS_SS7LINKDEL2         "Error: the signaling link is referred and forbidden to be deleted!"
+    IDS_DPCADD1             "Error :maximum of DPCs is %d"
+    IDS_DPCADD2             "Error:same setting as DPC[%d]"
+    IDS_DPCADD3             "Error:link group [%d] is not configured"
+    IDS_DPCADD4             "Error:link group [%d] is already referred"
+    IDS_CLIENTADD1          "Maximum of clients is %d"
+    IDS_CLIENTADD2          "Error: please confirm correct input!"
+    IDS_DPCEDIT1            "Error:same setting as DPC[%d]"
+    IDS_DPCEDIT2            "Error: link group [%d] is not configured"
+    IDS_DPCEDIT3            "Error:link group [%d] is already referred"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_CLIENTDEL1          "Error: deletion operation must begin with last client end"
+    IDS_CLIENTDEL2          "It is referred by signaling link [%d] and forbidden to be deleted"
+    IDS_CLIENTDEL3          "It is referred by CIC table and forbidden to be deleted"
+    IDS_LINKSETADD1         "Maximum of link groups is %d"
+    IDS_LINKSETADD2         "Error:signaling link [%d] is not configured"
+    IDS_LINKSETADD3         "Error:signaling link [%d] was already configured as one member in the link group"
+    IDS_LINKSETADD4         "Error:signaling link [%d] is not configured"
+    IDS_LINKSETADD5         "Error:same setting for two signaling links. "
+    IDS_LINKSETADD6         "Error:signaling link [%d] was already configured as one member in the link group"
+    IDS_LINKSETADD7         "Default"
+    IDS_LINKSETDEL1         "Error:Deletion operation must begin with last link group!"
+    IDS_LINKSETDEL2         "Error: the link group is referred and forbidden to be deleted!"
+    IDS_CICADD1             "Error:DPC[%d] is not configured"
+    IDS_CICADD2             "Error:CIC_PCM[%d] is out of range[0..127]"
+    IDS_CICADD3             "Error:client IP[%d] is not configured"
+    IDS_CICADD4             "Error:DPC[%d]:CIC_PCM[%d] is assigned"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_CICADD5             "Error: %s is assigned"
+    IDS_OPEN1               "Configuration file (*.ini)|*.ini|all(*.*)|*.*|"
+    IDS_SAVE1               "Save as"
+    IDS_SAVE2               "Please set complete OPC"
+    IDS_SAVE3               "Please set complete OPC"
+    IDS_SAVE4               "Please set server1 address"
+    IDS_SAVE5               "Successful save to %s"
+    IDS_INITSYS1            "Configuration program for SS7 server-[No File]"
+    IDS_MAINERROR1          "Error:%d#IP client is undefined!"
+    IDS_MAINERROR2          "Error: only 24-or 14-bit point code standard is allowed!"
+    IDS_STP_CODE            "STP code"
+    IDS_SP_CODE             "SP code"
+    IDS_ONLY_SP_CODE        "SP code"
+    IDS_WARNING_SAMEDPC     "Your STP code is equals to SP code. Click OK to set to the Associated Mode, Click Cancel return to the config dialog"
+    IDS_NONE                "None"
+    IDS_DIRECT_CONN         "Associated Mode"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_TUP_CIC             "TUP CIC setting"
+    IDS_ISUP_CIC            "ISUP CIC setting"
+    IDS_DEFAULT_TUP_IP      "TUP message defaults to"
+    IDS_DEFAULT_ISUP_IP     "ISUP message defaults to"
+END
+
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)
+#ifdef _WIN32
+LANGUAGE 4, 2
+#pragma code_page(936)
+#endif //_WIN32
+#include "res\ShSS7ServerConfig.rc2"  // non-Microsoft Visual C++ edited resources
+#include "l.chs\afxres.rc"          // Standard components
+#endif
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#endif //_WIN32
+#include "res\ShSS7ServerConfig.rc2"  // non-Microsoft Visual C++ edited resources
+#ifdef __AFXRES_RC__
+#undef __AFXRES_RC__
+#endif
+#include "afxres.rc"          // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

@@ -1,0 +1,10 @@
+TOPDIR = $(shell cd ../../..; pwd)
+include $(TOPDIR)/rules.make-sbc200
+CFLAGS += -fno-for-scope
+CFLAGS +=-DMARVELL_LINUX
+DLLNAME := libSs7Server.so
+SRCS=$(wildcard *.cpp)
+OBJS=$(patsubst %.cpp,%.o,$(SRCS))
+OBJS += $(COMPATOBJ)
+LIB +=-Wl,--version-script=api.map
+include $(TOPDIR)/common.make-sbc200

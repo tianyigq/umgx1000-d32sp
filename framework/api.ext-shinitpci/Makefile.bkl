@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<makefile>
+
+  <dll id="drivers.framework.api.ext [shinitpci]" template="default">
+    <!-- Settings -->
+    <dllname>shinitpci</dllname>
+    <libname>shinitpci</libname>
+    <include>drivers/common</include>
+    <include>interface</include>
+    <sys-lib>user32</sys-lib>
+    <set var="source_path">drivers/framework/api.ext-shinitpci/</set>
+    <define>_CRT_SECURE_NO_WARNINGS</define>
+    <!-- Source -->
+    <sources>$(source_path)shinitpci.cpp</sources>
+    <headers>$(source_path)Ioctlcmd.h</headers>
+    <headers>$(source_path)shinitpci.h</headers>
+  </dll>
+
+</makefile>

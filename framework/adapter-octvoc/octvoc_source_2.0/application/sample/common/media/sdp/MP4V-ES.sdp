@@ -1,0 +1,4 @@
+v=0 
+s=Test MPEG-4 stream 
+m=video 49152/2 RTP/AVP 98
+a=rtpmap:98 MP4V-ES/90000 

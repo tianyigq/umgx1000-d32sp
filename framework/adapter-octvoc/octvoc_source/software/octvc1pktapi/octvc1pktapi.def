@@ -1,0 +1,37 @@
+EXPORTS
+
+OctVc1PktApiInstGetSize				@100
+OctVc1PktApiInstInit				@101
+OctVc1PktApiInstTerm				@102
+OctVc1PktApiInstStats				@103
+OctVc1PktApiInstRecv				@104
+OctVc1PktApiInstDiscoverDev			@105
+
+OctVc1PktApiCnctOpen				@200
+OctVc1PktApiCnctBridgedOpen			@201
+OctVc1PktApiCnctClose				@202
+OctVc1PktApiCnctStats				@203
+OctVc1PktApiCnctDataSend			@204
+
+OctVc1PktApiSessOpen				@300
+OctVc1PktApiSessClose				@301
+OctVc1PktApiSessStats				@302
+OctVc1PktApiSessCmdSend				@303
+OctVc1PktApiSessCmdExecute			@304
+
+OctVc1PktApiGetLocalMacAddr			@400
+
+OctVc1PktApiOsSleep					@1001
+OctVc1PktApiOsGetTimeMs				@1002
+
+OctVc1PktApiHelperSessGetInst		@1101
+OctVc1PktApiHelperInstGetOsContext	@1102
+
+
+OctVc1PktApiTransportOpen			@1201
+OctVc1PktApiTransportClose			@1202
+OctVc1PktApiTransportSend			@1203
+OctVc1PktApiTransportRecv			@1204
+OctVc1PktApiTransportGetLocalMac	@1205
+OctVc1PktApiTransportLoopbackOpen	@1206
+OctVc1PktApiTransportSelect			@1207

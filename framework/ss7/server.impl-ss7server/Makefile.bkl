@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<makefile>
+
+  <dll id="drivers.framework.ss7.server.impl [ss7server]" template="default">
+    <!-- Settings -->
+    <dllname>ss7server</dllname>
+    <libname>ss7server</libname>
+    <include>drivers/common</include>
+    <sys-lib>user32</sys-lib>
+    <sys-lib>winmm</sys-lib>
+    <define>_CRT_SECURE_NO_WARNINGS</define>
+    <!-- Source -->
+    <set var="source_path">drivers/framework/ss7/server.impl-ss7server/</set>
+    <sources>$(source_path)MsuQueue.cpp</sources>
+    <sources>$(source_path)Ss7Server.cpp</sources>
+    <headers>$(source_path)Ss7Msu.h</headers>
+    <headers>$(source_path)MsuQueue.h</headers>
+    <headers>$(source_path)MmfServer.h</headers>
+    <headers>$(source_path)Mtp3.h</headers>
+    <headers>$(source_path)resource.h</headers>
+    <headers>$(source_path)Ss7Server.h</headers>
+    <headers>$(source_path)TcpIp.h</headers>
+    <headers>$(source_path)TcpServer.h</headers>
+  </dll>
+
+</makefile>
